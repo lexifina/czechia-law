@@ -21,6 +21,7 @@ Each version is one commit (`Kind: draft`, no `In-force:` trailer), dated the da
 | 2026-09-03 | 14/1 | Usnesení výboru pro životní prostředí č. 28 ze dne 2. září 2026 k vládnímu návrhu zákona, kterým se mění zákon č. 73/2012 Sb., o látkách, které poškozují ozonovou vrstvu, a o fluorovaných skleníkových plynech, ve znění pozdějších předpisů, a další související předpisy | [t001401.md](t001401.md) |
 | 2026-09-23 | 14/2 | Pozměňovací a jiné návrhy k vládnímu návrhu zákona, kterým se mění zákon č. 73/2012 Sb., o látkách, které poškozují ozonovou vrstvu, a o fluorovaných skleníkových plynech, ve znění pozdějších předpisů, a další související předpisy | [t001402.md](t001402.md) |
 | 2026-10-01 | 14/3 | Usnesení garančního výboru č. 34 ze dne 30. září 2026 k vládnímu návrhu zákona, kterým se mění zákon č. 73/2012 Sb., o látkách, které poškozují ozonovou vrstvu, a o fluorovaných skleníkových plynech, ve znění pozdějších předpisů, a další související předpisy | [t001403.md](t001403.md) |
+| 2026-11-26 | 14/4 | Návrh zákona, kterým se mění zákon č. 73/2012 Sb., o látkách, které poškozují ozonovou vrstvu, a o fluorovaných skleníkových plynech, ve znění pozdějších předpisů, a další související předpisy, vrácený Senátem | [t001404.md](t001404.md) |
 
 ## Files
 
@@ -34,5 +35,6 @@ Text as published by psp.cz, extracted from the official file and checked agains
 | [t001401.md](t001401.md) | 14/1 | Text | [t001401.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=279324) | pymupdf / pdftotext 1.0000 |
 | [t001402.md](t001402.md) | 14/2 | Text | [t001402.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=280387) | pymupdf / pdftotext 1.0000 |
 | [t001403.md](t001403.md) | 14/3 | Text | [t001403.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=280885) | pymupdf / pdftotext 1.0000 |
+| [t001404.md](t001404.md) | 14/4 | Text | [t001404.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=283425) | pymupdf / pdftotext 1.0000 |
 
 Návrh / draft: not law. This text was never in force as written here; see the act it became, if any.
