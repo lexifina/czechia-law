@@ -28,6 +28,7 @@ Each version is one commit (`Kind: draft`, no `In-force:` trailer), dated the da
 | 2026-07-02 | 69/8 | Pozměňovací a jiné návrhy k vládnímu návrhu zákona o digitální ekonomice a o změně některých souvisejících zákonů | [t006908.md](t006908.md) |
 | 2026-09-04 | 69/9 | Usnesení garančního výboru č. 91 ze dne 3. září 2026 k vládnímu návrhu zákona o digitální ekonomice a o změně některých souvisejících zákonů | [t006909.md](t006909.md) |
 | 2026-11-26 | 69/10 | Návrh zákona o digitální ekonomice a o změně některých souvisejících zákonů, vrácený Senátem | [t0069100000.md](t0069100000.md) |
+| 2026-11-26 | 69/11 | Usnesení Senátu k návrhu zákona o digitální ekonomice a o změně některých souvisejících zákonů | [t0069110000.md](t0069110000.md) |
 
 ## Files
 
@@ -50,5 +51,6 @@ Text as published by psp.cz, extracted from the official file and checked agains
 | [t006908.md](t006908.md) | 69/8 | Text | [t006908.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=277925) | pymupdf / pdftotext 1.0000 |
 | [t006909.md](t006909.md) | 69/9 | Text | [t006909.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=279353) | pymupdf / pdftotext 1.0000 |
 | [t0069100000.md](t0069100000.md) | 69/10 | Text | [t0069100000.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=283437) | pymupdf / pdftotext 1.0000 |
+| [t0069110000.md](t0069110000.md) | 69/11 | Text | [t0069110000.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=283440) | pymupdf / pdftotext 1.0000 |
 
 Návrh / draft: not law. This text was never in force as written here; see the act it became, if any.
