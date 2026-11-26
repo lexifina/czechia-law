@@ -22,6 +22,7 @@ Each version is one commit (`Kind: draft`, no `In-force:` trailer), dated the da
 | 2026-09-23 | 58/2 | Pozměňovací a jiné návrhy k vládnímu návrhu zákona, kterým se mění zákon č. 542/2020 Sb., o výrobcích s ukončenou životností, ve znění pozdějších předpisů, a další související zákony | [t005802.md](t005802.md) |
 | 2026-10-01 | 58/3 | Usnesení garančního výboru č. 35 ze dne 30. září 2026 k vládnímu návrhu zákona, kterým se mění zákon č. 542/2020 Sb., o výrobcích s ukončenou životností, ve znění pozdějších předpisů, a další související zákony | [t005803.md](t005803.md) |
 | 2026-11-26 | 58/4 | Návrh zákona, kterým se mění zákon č. 542/2020 Sb., o výrobcích s ukončenou životností, ve znění pozdějších předpisů, a další související zákony, vrácený Senátem | [t005804.md](t005804.md) |
+| 2026-11-26 | 58/5 | Usnesení Senátu k návrhu zákona, kterým se mění zákon č. 542/2020 Sb., o výrobcích s ukončenou životností, ve znění pozdějších předpisů, a další související zákony | [t005805.md](t005805.md) |
 
 ## Files
 
@@ -37,5 +38,6 @@ Text as published by psp.cz, extracted from the official file and checked agains
 | [t005802.md](t005802.md) | 58/2 | Text | [t005802.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=280396) | pymupdf / pdftotext 1.0000 |
 | [t005803.md](t005803.md) | 58/3 | Text | [t005803.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=280888) | pymupdf / pdftotext 1.0000 |
 | [t005804.md](t005804.md) | 58/4 | Text | [t005804.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=283431) | pymupdf / pdftotext 1.0000 |
+| [t005805.md](t005805.md) | 58/5 | Text | [t005805.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=283434) | pymupdf / pdftotext 1.0000 |
 
 Návrh / draft: not law. This text was never in force as written here; see the act it became, if any.
