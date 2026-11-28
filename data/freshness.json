@@ -1,6 +1,6 @@
 {
  "schema": "cz-freshness/1",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-28",
  "note": "How current czechia-law is, from its check trail (data/checks/): the day e-Sbírka's open data was last read and every act checked against it. tools/checktrail.py reads the trail.",
  "checked_against_official_source": "2026-11-27",
  "totals": {

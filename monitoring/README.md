@@ -4,14 +4,14 @@
 
 Jak global-law sleduje všechny země: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Tato stránka je totéž jen pro Česko: každé čtení oficiálního zdroje, kdy proběhlo a co z něj vzešlo (nové, změněné a zrušené předpisy). Strojově čitelná podoba je v [data/checks/](../data/checks/) (JSON Lines, schéma `lexifina-check/1`), v `git log` jako commity `Kind: check` a po měsících v [checks/](checks/).
 
-**Poslední kontrola:** 2026-11-27 05:43 UTC, e-Sbírka – otevřená data (Ministerstvo vnitra ČR): přečteno 12 adres; 2 nových, 1 změněných, 0 zrušených; změny zveřejněny; nezveřejněno 11, z toho bez důvodu 0. Příznaky: `flip-flop`.
+**Poslední kontrola:** 2026-11-28 13:30 UTC, e-Sbírka – otevřená data (Ministerstvo vnitra ČR): přečteno 6 adres; 0 nových, 0 změněných, 0 zrušených; data zdroje ještě nebyla obnovena; nezveřejněno 0, z toho bez důvodu 0.
 
 ## Zdroje
 
 | Zdroj | Složky | Jak často | Poslední úspěšná kontrola | Poslední výsledek | Stav |
 | --- | --- | --- | --- | --- | --- |
-| [e-Sbírka – otevřená data (Ministerstvo vnitra ČR)](https://opendata.eselpoint.gov.cz/datove-sady-esbirka/) | `sb/` | denně | 2026-11-27 05:43 UTC | změny zveřejněny | sledován |
-| [e-Sbírka – mezinárodní smlouvy a Úřední list](https://opendata.eselpoint.gov.cz/datove-sady-esbirka/) | `sbms/`, `ul/`, `sb/` | denně | 2026-11-27 06:56 UTC | změny zveřejněny | sledován |
+| [e-Sbírka – otevřená data (Ministerstvo vnitra ČR)](https://opendata.eselpoint.gov.cz/datove-sady-esbirka/) | `sb/` | denně | 2026-11-27 05:43 UTC | data zdroje ještě nebyla obnovena | sledován |
+| [e-Sbírka – mezinárodní smlouvy a Úřední list](https://opendata.eselpoint.gov.cz/datove-sady-esbirka/) | `sbms/`, `ul/`, `sb/` | denně | 2026-11-27 06:56 UTC | data zdroje ještě nebyla obnovena | sledován |
 | [Sbírka právních předpisů územních samosprávných celků](https://sbirkapp.gov.cz) | `local/` | denně | 2026-11-22 20:04 UTC | kontrola selhala | sledován: sčítání jednou týdně; předpisy, jejichž detail se dosud nečetl, jsou vedeny bez důvodu |
 | [Úřad pro publikace EU (Cellar)](https://publications.europa.eu) | `eu/` | týdně | — | — | zatím nesledován |
 | [Poslanecká sněmovna (otevřená data a tisky) a e-Legislativa](https://www.psp.cz) | `navrhy/`, `usneseni-vlady/` | týdně | 2026-11-23 07:03 UTC | beze změny | sledován: materiály ODOK a usnesení vlády se nečtou: robots.txt odok.gov.cz zakazuje roboty; z e-Legislativy jen hlavičky datových sad |
@@ -23,6 +23,21 @@ Jak global-law sleduje všechny země: [global-law monitoring/](https://github.c
 
 | Začátek (UTC) | Zdroj | Přečteno | Nové | Změněné | Zrušené | Nezveřejněno (bez důvodu) | Výsledek | Commity |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-28 13:30](checks/2026-11.md#cz-e-sbirka-20261128t133002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-28 13:06](checks/2026-11.md#cz-e-sbirka-20261128t130615z) | e-sbirka | 0 | 0 | 0 | 0 | 0 (0) | zdroj neodpověděl | — |
+| [2026-11-28 11:50](checks/2026-11.md#cz-e-sbirka-extra-20261128t115007z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-28 11:30](checks/2026-11.md#cz-e-sbirka-20261128t113002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-28 10:50](checks/2026-11.md#cz-e-sbirka-extra-20261128t105002z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-28 10:30](checks/2026-11.md#cz-e-sbirka-20261128t103002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-28 09:50](checks/2026-11.md#cz-e-sbirka-extra-20261128t095002z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-28 09:30](checks/2026-11.md#cz-e-sbirka-20261128t093002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-28 08:50](checks/2026-11.md#cz-e-sbirka-extra-20261128t085002z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-28 08:30](checks/2026-11.md#cz-e-sbirka-20261128t083002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-28 07:50](checks/2026-11.md#cz-e-sbirka-extra-20261128t075002z) | e-sbirka-extra | 0 | 0 | 0 | 0 | 0 (0) | zdroj neodpověděl | — |
+| [2026-11-28 07:30](checks/2026-11.md#cz-e-sbirka-20261128t073002z) | e-sbirka | 0 | 0 | 0 | 0 | 0 (0) | zdroj neodpověděl | — |
+| [2026-11-28 06:50](checks/2026-11.md#cz-e-sbirka-extra-20261128t065002z) | e-sbirka-extra | 0 | 0 | 0 | 0 | 0 (0) | zdroj neodpověděl | — |
+| [2026-11-28 06:30](checks/2026-11.md#cz-e-sbirka-20261128t063002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-28 05:30](checks/2026-11.md#cz-e-sbirka-20261128t053002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
 | [2026-11-27 06:50](checks/2026-11.md#cz-e-sbirka-extra-20261127t065002z) | e-sbirka-extra | 6 | 1 | 0 | 0 | 1 (0) | změny zveřejněny | [1](https://github.com/lexifina/czechia-law/compare/26355b7a2ed1...60fc48d32aab) |
 | [2026-11-27 05:30](checks/2026-11.md#cz-e-sbirka-20261127t053002z) | e-sbirka | 12 | 2 | 1 | 0 | 11 (0) | změny zveřejněny `flip-flop` | [3](https://github.com/lexifina/czechia-law/compare/75374e8b89b3...87cf75b5f829) |
 | [2026-11-26 06:50](checks/2026-11.md#cz-e-sbirka-extra-20261126t065002z) | e-sbirka-extra | 6 | 4 | 0 | 0 | 1 (0) | změny zveřejněny | [4](https://github.com/lexifina/czechia-law/compare/86dcbde1bbcc...03f3437e6386) |
