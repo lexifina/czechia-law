@@ -23,6 +23,8 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-28 14:50](checks/2026-11.md#cz-e-sbirka-extra-20261128t145003z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
+| [2026-11-28 13:50](checks/2026-11.md#cz-e-sbirka-extra-20261128t135003z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
 | [2026-11-28 13:30](checks/2026-11.md#cz-e-sbirka-20261128t133002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
 | [2026-11-28 13:06](checks/2026-11.md#cz-e-sbirka-20261128t130615z) | e-sbirka | 0 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
 | [2026-11-28 11:50](checks/2026-11.md#cz-e-sbirka-extra-20261128t115007z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |

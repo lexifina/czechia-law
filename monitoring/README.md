@@ -23,6 +23,8 @@ Jak global-law sleduje všechny země: [global-law monitoring/](https://github.c
 
 | Začátek (UTC) | Zdroj | Přečteno | Nové | Změněné | Zrušené | Nezveřejněno (bez důvodu) | Výsledek | Commity |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-28 14:50](checks/2026-11.md#cz-e-sbirka-extra-20261128t145003z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-28 13:50](checks/2026-11.md#cz-e-sbirka-extra-20261128t135003z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
 | [2026-11-28 13:30](checks/2026-11.md#cz-e-sbirka-20261128t133002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
 | [2026-11-28 13:06](checks/2026-11.md#cz-e-sbirka-20261128t130615z) | e-sbirka | 0 | 0 | 0 | 0 | 0 (0) | zdroj neodpověděl | — |
 | [2026-11-28 11:50](checks/2026-11.md#cz-e-sbirka-extra-20261128t115007z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
