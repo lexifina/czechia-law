@@ -4,7 +4,7 @@
 
 Jak global-law sleduje všechny země: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Tato stránka je totéž jen pro Česko: každé čtení oficiálního zdroje, kdy proběhlo a co z něj vzešlo (nové, změněné a zrušené předpisy). Strojově čitelná podoba je v [data/checks/](../data/checks/) (JSON Lines, schéma `lexifina-check/1`), v `git log` jako commity `Kind: check` a po měsících v [checks/](checks/).
 
-**Poslední kontrola:** 2026-11-28 13:30 UTC, e-Sbírka – otevřená data (Ministerstvo vnitra ČR): přečteno 6 adres; 0 nových, 0 změněných, 0 zrušených; data zdroje ještě nebyla obnovena; nezveřejněno 0, z toho bez důvodu 0.
+**Poslední kontrola:** 2026-11-29 13:30 UTC, e-Sbírka – otevřená data (Ministerstvo vnitra ČR): přečteno 6 adres; 0 nových, 0 změněných, 0 zrušených; data zdroje ještě nebyla obnovena; nezveřejněno 0, z toho bez důvodu 0.
 
 ## Zdroje
 
@@ -23,6 +23,20 @@ Jak global-law sleduje všechny země: [global-law monitoring/](https://github.c
 
 | Začátek (UTC) | Zdroj | Přečteno | Nové | Změněné | Zrušené | Nezveřejněno (bez důvodu) | Výsledek | Commity |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-29 13:30](checks/2026-11.md#cz-e-sbirka-20261129t133002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-29 12:50](checks/2026-11.md#cz-e-sbirka-extra-20261129t125002z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-29 12:40](checks/2026-11.md#cz-e-sbirka-20261129t124037z) | e-sbirka | 0 | 0 | 0 | 0 | 0 (0) | zdroj neodpověděl | — |
+| [2026-11-29 10:50](checks/2026-11.md#cz-e-sbirka-extra-20261129t105002z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-29 10:30](checks/2026-11.md#cz-e-sbirka-20261129t103002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-29 09:50](checks/2026-11.md#cz-e-sbirka-extra-20261129t095002z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-29 09:30](checks/2026-11.md#cz-e-sbirka-20261129t093002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-29 08:50](checks/2026-11.md#cz-e-sbirka-extra-20261129t085002z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-29 08:30](checks/2026-11.md#cz-e-sbirka-20261129t083002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-29 07:50](checks/2026-11.md#cz-e-sbirka-extra-20261129t075002z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-29 07:30](checks/2026-11.md#cz-e-sbirka-20261129t073002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-29 06:50](checks/2026-11.md#cz-e-sbirka-extra-20261129t065001z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-29 06:30](checks/2026-11.md#cz-e-sbirka-20261129t063002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
+| [2026-11-29 05:30](checks/2026-11.md#cz-e-sbirka-20261129t053001z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
 | [2026-11-28 14:50](checks/2026-11.md#cz-e-sbirka-extra-20261128t145003z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
 | [2026-11-28 13:50](checks/2026-11.md#cz-e-sbirka-extra-20261128t135003z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
 | [2026-11-28 13:30](checks/2026-11.md#cz-e-sbirka-20261128t133002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | data zdroje ještě nebyla obnovena | — |
