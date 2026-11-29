@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Czechia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-11-28 13:30 UTC, e-Sbírka open data (Ministry of the Interior): 6 addresses read; 0 added, 0 changed, 0 removed; the source had not refreshed its data yet; 0 not published, 0 of them with no reason.
+**Last check:** 2026-11-29 13:30 UTC, e-Sbírka open data (Ministry of the Interior): 6 addresses read; 0 added, 0 changed, 0 removed; the source had not refreshed its data yet; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -23,6 +23,20 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-29 13:30](checks/2026-11.md#cz-e-sbirka-20261129t133002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
+| [2026-11-29 12:50](checks/2026-11.md#cz-e-sbirka-extra-20261129t125002z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
+| [2026-11-29 12:40](checks/2026-11.md#cz-e-sbirka-20261129t124037z) | e-sbirka | 0 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2026-11-29 10:50](checks/2026-11.md#cz-e-sbirka-extra-20261129t105002z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
+| [2026-11-29 10:30](checks/2026-11.md#cz-e-sbirka-20261129t103002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
+| [2026-11-29 09:50](checks/2026-11.md#cz-e-sbirka-extra-20261129t095002z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
+| [2026-11-29 09:30](checks/2026-11.md#cz-e-sbirka-20261129t093002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
+| [2026-11-29 08:50](checks/2026-11.md#cz-e-sbirka-extra-20261129t085002z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
+| [2026-11-29 08:30](checks/2026-11.md#cz-e-sbirka-20261129t083002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
+| [2026-11-29 07:50](checks/2026-11.md#cz-e-sbirka-extra-20261129t075002z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
+| [2026-11-29 07:30](checks/2026-11.md#cz-e-sbirka-20261129t073002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
+| [2026-11-29 06:50](checks/2026-11.md#cz-e-sbirka-extra-20261129t065001z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
+| [2026-11-29 06:30](checks/2026-11.md#cz-e-sbirka-20261129t063002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
+| [2026-11-29 05:30](checks/2026-11.md#cz-e-sbirka-20261129t053001z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
 | [2026-11-28 14:50](checks/2026-11.md#cz-e-sbirka-extra-20261128t145003z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
 | [2026-11-28 13:50](checks/2026-11.md#cz-e-sbirka-extra-20261128t135003z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
 | [2026-11-28 13:30](checks/2026-11.md#cz-e-sbirka-20261128t133002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
