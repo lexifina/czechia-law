@@ -22,6 +22,7 @@ Each version is one commit (`Kind: draft`, no `In-force:` trailer), dated the da
 | 2026-10-16 | 324/2 | Oponentní zpráva menšiny poslanců rozpočtového výboru č. 160 ze dne 12. října 2026 k vládnímu návrhu zákona o státním rozpočtu České republiky na rok 2027 | [t032402.md](t032402.md) |
 | 2026-11-12 | 324/3 | Usnesení rozpočtového výboru č. 183 ze dne 11. listopadu 2026 k vládnímu návrhu zákona o státním rozpočtu České republiky na rok 2027 | [t032403.md](t032403.md), [t0324a3.md](t0324a3.md), [t0324b3.md](t0324b3.md) |
 | 2026-11-30 | 324/4 | Návrh usnesení a pozměňovací návrhy k vládnímu návrhu zákona o státním rozpočtu ČR na rok 2027 a k vládnímu návrhu státního rozpočtu České republiky na rok 2027 přednesené v rozpravě ve 2. čtení | [t032404.md](t032404.md), [t0324a4.md](t0324a4.md), [t0324b4.md](t0324b4.md), [t0324c4.md](t0324c4.md) |
+| 2026-11-30 | 324/5 | Návrhy doprovodných usnesení k návrhu zákona o státním rozpočtu a k návrhu státního rozpočtu na rok 2027 z jednání Poslanecké sněmovny 2. čtení | [t032405.md](t032405.md) |
 
 ## Files
 
@@ -60,5 +61,6 @@ Text as published by psp.cz, extracted from the official file and checked agains
 | [t0324a4.md](t0324a4.md) | 324/4 | Text | [t0324a4.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=283594) | pymupdf / pdftotext 1.0000 |
 | [t0324b4.md](t0324b4.md) | 324/4 | Text | [t0324b4.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=283596) | pymupdf / pdftotext 1.0000 |
 | [t0324c4.md](t0324c4.md) | 324/4 | Text | [t0324c4.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=283598) | pymupdf / pdftotext 1.0000 |
+| [t032405.md](t032405.md) | 324/5 | Text | [t032405.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=283601) | pymupdf / pdftotext 1.0000 |
 
 Návrh / draft: not law. This text was never in force as written here; see the act it became, if any.
