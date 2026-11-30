@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-30T05:43:29Z",
+ "generated": "2026-11-30T06:57:18Z",
  "last_success": {
   "courts": null,
   "e-sbirka": "2026-11-30T05:43:29Z",
-  "e-sbirka-extra": "2026-11-27T06:56:20Z",
+  "e-sbirka-extra": "2026-11-30T06:57:17Z",
   "eu-cellar": null,
   "legislative-process": "2026-11-23T07:03:17Z",
   "ndk": null,
@@ -260,73 +260,84 @@
    }
   },
   "e-sbirka-extra": {
-   "attempt": 9,
+   "attempt": 1,
    "audit": null,
-   "census": {},
-   "check_id": "cz-e-sbirka-extra-20261129T145002Z",
-   "commits": null,
+   "census": {
+    "newest_at_source": "sb/2026/234",
+    "newest_in_repo": "sb/2026/234",
+    "repo": 26821,
+    "source_in_scope": 26821
+   },
+   "check_id": "cz-e-sbirka-extra-20261130T065002Z",
+   "commits": {
+    "count": 1,
+    "from": "51a48127ee142421c82fd81d4297e78bf1bcc787",
+    "to": "fd826d9f6d705ce348ad63b2630d5b6238fac0c9"
+   },
    "corpus": "czechia/national/treaties-and-journal",
    "error": null,
-   "finished": "2026-11-29T14:50:03Z",
+   "finished": "2026-11-30T06:57:17Z",
    "flags": [],
    "gap": [],
-   "outcome": "not-refreshed",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "sbms/2007/19"
+    ],
     "changed": [],
     "removed": []
    },
    "requests": [
     {
-     "at": "2026-11-29T14:50:02Z",
-     "bytes": 179617202,
-     "etag": "ab4bdb2-6613920eec508",
-     "last_modified": "Fri, 27 Nov 2026 02:50:53 GMT",
+     "at": "2026-11-30T06:50:02Z",
+     "bytes": 179556898,
+     "etag": "ab3d222-6617590eef418",
+     "last_modified": "Mon, 30 Nov 2026 02:57:10 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/001PravniAktZneni.json.gz"
     },
     {
-     "at": "2026-11-29T14:50:02Z",
-     "bytes": 5495081,
-     "etag": "53d929-66138a3f1da18",
-     "last_modified": "Fri, 27 Nov 2026 02:15:56 GMT",
+     "at": "2026-11-30T06:50:02Z",
+     "bytes": 5495191,
+     "etag": "53d997-6617501531938",
+     "last_modified": "Mon, 30 Nov 2026 02:17:01 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/002PravniAkt.json.gz"
     },
     {
-     "at": "2026-11-29T14:50:02Z",
-     "bytes": 1242329412,
-     "etag": "4a0c7144-6613a7b3b3860",
-     "last_modified": "Fri, 27 Nov 2026 04:27:43 GMT",
+     "at": "2026-11-30T06:50:03Z",
+     "bytes": 1244683174,
+     "etag": "4a305ba6-66176ef822940",
+     "last_modified": "Mon, 30 Nov 2026 04:35:12 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/003PravniAktZneniFragment.json.gz"
     },
     {
-     "at": "2026-11-29T14:50:03Z",
-     "bytes": 532668766,
-     "etag": "1fbfe15e-661387523c020",
-     "last_modified": "Fri, 27 Nov 2026 02:02:51 GMT",
+     "at": "2026-11-30T06:50:03Z",
+     "bytes": 532692334,
+     "etag": "1fc03d6e-66174e7a35e80",
+     "last_modified": "Mon, 30 Nov 2026 02:09:50 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/004PravniAktFragment.json.gz"
     },
     {
-     "at": "2026-11-29T14:50:03Z",
-     "bytes": 6260032,
-     "etag": "5f8540-66139dde8ce60",
-     "last_modified": "Fri, 27 Nov 2026 03:43:44 GMT",
+     "at": "2026-11-30T06:50:03Z",
+     "bytes": 6375671,
+     "etag": "6148f7-661764d33c6d0",
+     "last_modified": "Mon, 30 Nov 2026 03:49:49 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/006PravniAktMetadata.json.gz"
     },
     {
-     "at": "2026-11-29T14:50:03Z",
-     "bytes": 20177972,
-     "etag": "133e434-66138b97aa388",
-     "last_modified": "Fri, 27 Nov 2026 02:21:58 GMT",
+     "at": "2026-11-30T06:50:03Z",
+     "bytes": 20177964,
+     "etag": "133e42c-6617517ea8bb8",
+     "last_modified": "Mon, 30 Nov 2026 02:23:20 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/007PravniAktKonsolidacniVazba.json.gz"
@@ -339,12 +350,54 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-11-27",
+   "snapshot": "2026-11-30",
    "source": "e-sbirka-extra",
-   "started": "2026-11-29T14:50:02Z",
-   "titles": {},
+   "started": "2026-11-30T06:50:02Z",
+   "titles": {
+    "sbms/2007/19": "Sdělení Ministerstva zahraničních věcí, kterým se doplňují sdělení č. 61/1991 Sb., č. 251/1991 Sb., č. 29/1998 Sb., č. 60/1999 Sb., č. 9/2002 Sb. m. s., č. 46/2"
+   },
    "unexplained": 0,
-   "verify": null
+   "verify": {
+    "corrections": 0,
+    "differ_examples": [
+     "sb/1997/n63",
+     "sb/2003/n1",
+     "sb/2020/n1",
+     "sbms/2013/8",
+     "sbms/2013/37",
+     "sbms/2013/41",
+     "sbms/2013/42",
+     "sbms/2013/44",
+     "sbms/2013/45",
+     "sbms/2013/50",
+     "sbms/2013/59",
+     "sbms/2013/66",
+     "sbms/2013/67",
+     "sbms/2013/82",
+     "sbms/2013/83",
+     "sbms/2013/93",
+     "sbms/2013/96",
+     "sbms/2013/97"
+    ],
+    "ends_checked": 0,
+    "ends_wrong": 0,
+    "hist_tip_checked": 11979,
+    "method": "letters and digits of every new text equal e-Sbírka's fragments; every held item rendered again and compared with its file at the tip of main (blob id); an item whose record changed at e-Sbírka and whose text differs is corrected; versions_differ counts the rest",
+    "new_versions_checked": 0,
+    "ok": false,
+    "prom_rendered_again": 14841,
+    "published_checked": [
+     {
+      "batch": "sbms",
+      "commits": 1,
+      "mismatches": 0
+     }
+    ],
+    "restated": 0,
+    "stale_at_head_touched": 0,
+    "versions_checked": 26820,
+    "versions_differ": 18
+   }
   },
   "legislative-process": {
    "attempt": 1,
