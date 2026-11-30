@@ -4,13 +4,13 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Czechia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-11-29 14:30 UTC, e-Sbírka open data (Ministry of the Interior): 6 addresses read; 0 added, 0 changed, 0 removed; the source had not refreshed its data yet; 0 not published, 0 of them with no reason.
+**Last check:** 2026-11-30 05:43 UTC, e-Sbírka open data (Ministry of the Interior): 12 addresses read; 0 added, 2 changed, 4 removed; changes published; 11 not published, 0 of them with no reason. Flags: `flip-flop`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [e-Sbírka open data (Ministry of the Interior)](https://opendata.eselpoint.gov.cz/datove-sady-esbirka/) | `sb/` | daily | 2026-11-27 05:43 UTC | the source had not refreshed its data yet | watched |
+| [e-Sbírka open data (Ministry of the Interior)](https://opendata.eselpoint.gov.cz/datove-sady-esbirka/) | `sb/` | daily | 2026-11-30 05:43 UTC | changes published | watched |
 | [e-Sbírka: international treaties and the Official Journal](https://opendata.eselpoint.gov.cz/datove-sady-esbirka/) | `sbms/`, `ul/`, `sb/` | daily | 2026-11-27 06:56 UTC | the source had not refreshed its data yet | watched |
 | [Collection of Legal Regulations of Local and Regional Authorities](https://sbirkapp.gov.cz) | `local/` | daily | 2026-11-22 20:04 UTC | the check failed | watched: census once a week; regulations whose detail page has not been read yet are listed with no reason |
 | [EU Publications Office (Cellar)](https://publications.europa.eu) | `eu/` | weekly | — | — | not watched yet |
@@ -23,6 +23,7 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-30 05:30](checks/2026-11.md#cz-e-sbirka-20261130t053001z) | e-sbirka | 12 | 0 | 2 | 4 | 11 (0) | changes published `flip-flop` | [17](https://github.com/lexifina/czechia-law/compare/bed5653715f5...9c108fe7ac97) |
 | [2026-11-29 14:50](checks/2026-11.md#cz-e-sbirka-extra-20261129t145002z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
 | [2026-11-29 14:30](checks/2026-11.md#cz-e-sbirka-20261129t143002z) | e-sbirka | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
 | [2026-11-29 13:50](checks/2026-11.md#cz-e-sbirka-extra-20261129t135002z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | the source had not refreshed its data yet | — |
