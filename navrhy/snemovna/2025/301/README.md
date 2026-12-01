@@ -22,6 +22,7 @@ Each version is one commit (`Kind: draft`, no `In-force:` trailer), dated the da
 | 2026-11-11 | 301/2 | Záznam výboru pro sociální politiku č. 55 ze dne 11. listopadu 2026 k vládnímu návrhu zákona o platformové práci | [t030102.md](t030102.md) |
 | 2026-11-18 | 301/3 | Usnesení hospodářského výboru č. 130 ze dne 12. listopadu 2026 k vládnímu návrhu zákona o platformové práci | [t030103.md](t030103.md) |
 | 2026-11-26 | 301/4 | Pozměňovací a jiné návrhy k vládnímu návrhu zákona o platformové práci | [t030104.md](t030104.md) |
+| 2026-12-01 | 301/5 | Usnesení garančního výboru č. 59 ze dne 1. prosince 2026 k vládnímu návrhu zákona o platformové práci | [t030105.md](t030105.md) |
 
 ## Files
 
@@ -36,5 +37,6 @@ Text as published by psp.cz, extracted from the official file and checked agains
 | [t030102.md](t030102.md) | 301/2 | Text | [t030102.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=282476) | pymupdf / pdftotext 1.0000 |
 | [t030103.md](t030103.md) | 301/3 | Text | [t030103.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=282729) | pymupdf / pdftotext 1.0000 |
 | [t030104.md](t030104.md) | 301/4 | Text | [t030104.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=283453) | pymupdf / pdftotext 1.0000 |
+| [t030105.md](t030105.md) | 301/5 | Text | [t030105.pdf](https://www.psp.cz/sqw/text/orig2.sqw?idd=283660) | pymupdf / pdftotext 1.0000 |
 
 Návrh / draft: not law. This text was never in force as written here; see the act it became, if any.
