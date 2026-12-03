@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-02T06:55:50Z",
+ "generated": "2026-12-03T05:42:54Z",
  "last_success": {
   "courts": null,
-  "e-sbirka": "2026-12-02T05:43:41Z",
+  "e-sbirka": "2026-12-03T05:42:53Z",
   "e-sbirka-extra": "2026-12-02T06:55:49Z",
   "eu-cellar": null,
   "legislative-process": "2026-11-30T07:04:43Z",
@@ -15,20 +15,20 @@
    "attempt": 1,
    "audit": null,
    "census": {
-    "newest_at_source": "sb/2026/238",
-    "newest_in_repo": "sb/2026/238",
-    "repo": 18623,
-    "source_in_scope": 18631
+    "newest_at_source": "sb/2026/240",
+    "newest_in_repo": "sb/2026/239",
+    "repo": 18624,
+    "source_in_scope": 18633
    },
-   "check_id": "cz-e-sbirka-20261202T053001Z",
+   "check_id": "cz-e-sbirka-20261203T053001Z",
    "commits": {
-    "count": 17,
-    "from": "30452bb724445d1c59416c539a1fe7b59b9dfae4",
-    "to": "34299a2ffab3cb7317e37e26e399de6f8bcf6c06"
+    "count": 12,
+    "from": "5255d6d70539f03554ade45e23b6a9ce2431cfc1",
+    "to": "4780cf29a5bef8b82ed4c6e1bbddc57b2fff0b81"
    },
    "corpus": "czechia/national/acts",
    "error": null,
-   "finished": "2026-12-02T05:43:41Z",
+   "finished": "2026-12-03T05:42:53Z",
    "flags": [
     {
      "detail": "e-Sbírka's data alternates for: sb/2012/503",
@@ -75,130 +75,136 @@
      "detail": "vyhlášeno / promulgated 2026-11-24, účinnost / in force 2027-01-01",
      "id": "sb/2026/226",
      "reason": "awaiting-text"
+    },
+    {
+     "detail": "vyhlášeno / promulgated 2026-12-02, účinnost / in force 2029-01-01",
+     "id": "sb/2026/240",
+     "reason": "awaiting-text"
     }
    ],
    "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "sb/2026/239"
+    ],
     "changed": [
      "sb/2012/503",
-     "sb/2026/216",
-     "sb/2026/235",
-     "sb/2026/237",
-     "sb/2026/238"
+     "sb/2024/157",
+     "sb/2025/457"
     ],
     "removed": [
      "sb/2022/308",
      "sb/2024/55",
-     "sb/2024/63"
+     "sb/2024/63",
+     "sb/2026/215"
     ]
    },
    "requests": [
     {
-     "at": "2026-12-02T05:30:01Z",
-     "bytes": 180159617,
-     "etag": "abd0481-6619de5f93450",
-     "last_modified": "Wed, 02 Dec 2026 03:04:16 GMT",
+     "at": "2026-12-03T05:30:02Z",
+     "bytes": 180127561,
+     "etag": "abc8749-661b1ef211f98",
+     "last_modified": "Thu, 03 Dec 2026 02:58:29 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/001PravniAktZneni.json.gz"
     },
     {
-     "at": "2026-12-02T05:30:01Z",
-     "bytes": 5497495,
-     "etag": "53e297-6619d3fe24890",
-     "last_modified": "Wed, 02 Dec 2026 02:17:49 GMT",
+     "at": "2026-12-03T05:30:02Z",
+     "bytes": 5497716,
+     "etag": "53e374-661b13e99abe0",
+     "last_modified": "Thu, 03 Dec 2026 02:09:07 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/002PravniAkt.json.gz"
     },
     {
-     "at": "2026-12-02T05:30:01Z",
-     "bytes": 1238473464,
-     "etag": "49d19af8-6619f4a40e060",
-     "last_modified": "Wed, 02 Dec 2026 04:43:53 GMT",
+     "at": "2026-12-03T05:30:02Z",
+     "bytes": 1238271125,
+     "etag": "49ce8495-661b35d8f6da8",
+     "last_modified": "Thu, 03 Dec 2026 04:40:56 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/003PravniAktZneniFragment.json.gz"
     },
     {
-     "at": "2026-12-02T05:30:02Z",
-     "bytes": 533671235,
-     "etag": "1fcf2d43-6619d1165bd80",
-     "last_modified": "Wed, 02 Dec 2026 02:04:49 GMT",
+     "at": "2026-12-03T05:30:02Z",
+     "bytes": 533710650,
+     "etag": "1fcfc73a-661b10fad4418",
+     "last_modified": "Thu, 03 Dec 2026 01:56:00 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/004PravniAktFragment.json.gz"
     },
     {
-     "at": "2026-12-02T05:30:02Z",
-     "bytes": 6005811,
-     "etag": "5ba433-6619ea2e0fdc8",
-     "last_modified": "Wed, 02 Dec 2026 03:57:05 GMT",
+     "at": "2026-12-03T05:30:02Z",
+     "bytes": 6029470,
+     "etag": "5c009e-661b2ae585750",
+     "last_modified": "Thu, 03 Dec 2026 03:51:57 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/006PravniAktMetadata.json.gz"
     },
     {
-     "at": "2026-12-02T05:30:02Z",
-     "bytes": 20284923,
-     "etag": "13585fb-6619d57ddbbc8",
-     "last_modified": "Wed, 02 Dec 2026 02:24:32 GMT",
+     "at": "2026-12-03T05:30:02Z",
+     "bytes": 20275280,
+     "etag": "1356050-661b156f119f8",
+     "last_modified": "Thu, 03 Dec 2026 02:15:56 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/007PravniAktKonsolidacniVazba.json.gz"
     },
     {
-     "at": "2026-12-02T05:30:20Z",
-     "bytes": 180159617,
-     "last_modified": "Wed, 02 Dec 2026 03:04:16 GMT",
+     "at": "2026-12-03T05:30:22Z",
+     "bytes": 180127561,
+     "last_modified": "Thu, 03 Dec 2026 02:58:29 GMT",
      "method": "GET",
-     "sha256": "71f62112a06a1f6d507df1de42dc567f89d2131d2845606929aea4d4a9cf8fee",
+     "sha256": "d5d860fbc83a89ff0be3a7ad108f9931b4bc2adf6fa17eb561e55068e9a3f5e6",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/001PravniAktZneni.json.gz"
     },
     {
-     "at": "2026-12-02T05:30:22Z",
-     "bytes": 5497495,
-     "last_modified": "Wed, 02 Dec 2026 02:17:49 GMT",
+     "at": "2026-12-03T05:30:24Z",
+     "bytes": 5497716,
+     "last_modified": "Thu, 03 Dec 2026 02:09:07 GMT",
      "method": "GET",
-     "sha256": "23b279ff862f13102a03692544933c82bd6addad5989a9e1cd2e616b24e56ce6",
+     "sha256": "7a582be3d4611bcc8e44bf75374653db1f3111a8584075916dbc024a273e2df1",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/002PravniAkt.json.gz"
     },
     {
-     "at": "2026-12-02T05:32:35Z",
-     "bytes": 1238473464,
-     "last_modified": "Wed, 02 Dec 2026 04:43:53 GMT",
+     "at": "2026-12-03T05:32:20Z",
+     "bytes": 1238271125,
+     "last_modified": "Thu, 03 Dec 2026 04:40:56 GMT",
      "method": "GET",
-     "sha256": "d287c03671997239422a73a8ca3acebbad5a7a0e3f32ba7daf655c63fc9600ad",
+     "sha256": "e7753c6deddb8ef3de168979fcb75bbfc3c23876009b766f3d9a2f9d305b092f",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/003PravniAktZneniFragment.json.gz"
     },
     {
-     "at": "2026-12-02T05:33:31Z",
-     "bytes": 533671235,
-     "last_modified": "Wed, 02 Dec 2026 02:04:49 GMT",
+     "at": "2026-12-03T05:33:12Z",
+     "bytes": 533710650,
+     "last_modified": "Thu, 03 Dec 2026 01:56:00 GMT",
      "method": "GET",
-     "sha256": "b449a657e19dbcf6361090f77c47c5395b910700189dba62aa2a269985dd15f4",
+     "sha256": "e3f3af02ff71d80d076ad0b4f74f48d788d52500ddef017468e00ab9d3df87a7",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/004PravniAktFragment.json.gz"
     },
     {
-     "at": "2026-12-02T05:33:33Z",
-     "bytes": 6005811,
-     "last_modified": "Wed, 02 Dec 2026 03:57:05 GMT",
+     "at": "2026-12-03T05:33:14Z",
+     "bytes": 6029470,
+     "last_modified": "Thu, 03 Dec 2026 03:51:57 GMT",
      "method": "GET",
-     "sha256": "8a648c674a36fa528abba9f1256aea4db8cc4a25693918693c9ab383a3818dff",
+     "sha256": "c090c4e53f967484c74a82a033382f30775d7bfcbeb48ae6df04bd710da90f7f",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/006PravniAktMetadata.json.gz"
     },
     {
-     "at": "2026-12-02T05:33:37Z",
-     "bytes": 20284923,
-     "last_modified": "Wed, 02 Dec 2026 02:24:32 GMT",
+     "at": "2026-12-03T05:33:17Z",
+     "bytes": 20275280,
+     "last_modified": "Thu, 03 Dec 2026 02:15:56 GMT",
      "method": "GET",
-     "sha256": "fa898976e2260dbdefc8e37b65f69383dfac932e80220e134160b51cf31c3f49",
+     "sha256": "606c36537674b5acd0b2464b0a5c9970dd84dde0e5d3bb58e60ba083fcc6b7e6",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/007PravniAktKonsolidacniVazba.json.gz"
     }
@@ -207,26 +213,24 @@
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "sb/2026/235",
-     "sb/2026/237",
-     "sb/2026/238"
+     "sb/2026/239",
+     "sb/2026/240"
     ],
     "changed": [
      "sb/2012/503",
-     "sb/2026/216",
-     "sb/2026/235",
-     "sb/2026/237",
-     "sb/2026/238"
+     "sb/2024/157",
+     "sb/2025/457"
     ],
     "removed": [
      "sb/2022/308",
      "sb/2024/55",
-     "sb/2024/63"
+     "sb/2024/63",
+     "sb/2026/215"
     ]
    },
-   "snapshot": "2026-12-02",
+   "snapshot": "2026-12-03",
    "source": "e-sbirka",
-   "started": "2026-12-02T05:30:01Z",
+   "started": "2026-12-03T05:30:01Z",
    "titles": {
     "sb/2026/217": "Zákon, kterým se mění zákon č. 257/2016 Sb., o spotřebitelském úvěru, ve znění pozdějších předpisů, a další související zákony",
     "sb/2026/218": "Zákon o opatřeních ke snížení nákladů na zavádění sítí elektronických komunikací s velmi vysokou kapacitou",
@@ -235,7 +239,9 @@
     "sb/2026/221": "Zákon, kterým se mění zákon č. 13/1997 Sb., o pozemních komunikacích, ve znění pozdějších předpisů",
     "sb/2026/222": "Zákon, kterým se mění zákon č. 361/2000 Sb., o provozu na pozemních komunikacích a o změnách některých zákonů (zákon o silničním provozu), ve znění pozdějších p",
     "sb/2026/223": "Zákon, kterým se mění některé zákony na úseku vnitřní správy",
-    "sb/2026/226": "Vyhláška, kterou se mění vyhláška č. 130/2024 Sb., o stanovení obecních stavebních úřadů, ve znění pozdějších předpisů"
+    "sb/2026/226": "Vyhláška, kterou se mění vyhláška č. 130/2024 Sb., o stanovení obecních stavebních úřadů, ve znění pozdějších předpisů",
+    "sb/2026/239": "Vyhláška, kterou se mění vyhláška č. 414/2024 Sb., o rovnocennosti vzdělání úředníků územních samosprávných celků, ve znění vyhlášky č. 480/2025 Sb.",
+    "sb/2026/240": "Zákon o vstupu a pobytu cizinců (cizinecký zákon)"
    },
    "unexplained": 0,
    "verify": {
@@ -243,8 +249,8 @@
     "ends_wrong": 0,
     "fidelity_mismatch": 0,
     "ok": true,
-    "sha": "34299a2ffab3cb7317e37e26e399de6f8bcf6c06",
-    "versions_checked": 52546,
+    "sha": "4780cf29a5bef8b82ed4c6e1bbddc57b2fff0b81",
+    "versions_checked": 52545,
     "versions_differ": 0,
     "versions_without_file": 0
    }
