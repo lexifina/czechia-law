@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-04T05:43:18Z",
+ "generated": "2026-12-04T06:57:00Z",
  "last_success": {
   "courts": null,
   "e-sbirka": "2026-12-04T05:43:17Z",
-  "e-sbirka-extra": "2026-12-03T06:55:51Z",
+  "e-sbirka-extra": "2026-12-04T06:56:59Z",
   "eu-cellar": null,
   "legislative-process": "2026-11-30T07:04:43Z",
   "ndk": null,
@@ -262,75 +262,83 @@
    "attempt": 1,
    "audit": null,
    "census": {
-    "newest_at_source": "sb/2026/234",
-    "newest_in_repo": "sb/2026/234",
-    "repo": 26821,
-    "source_in_scope": 26821
+    "newest_at_source": "sb/2026/244",
+    "newest_in_repo": "sb/2026/244",
+    "repo": 26824,
+    "source_in_scope": 26824
    },
-   "check_id": "cz-e-sbirka-extra-20261203T065001Z",
-   "commits": null,
+   "check_id": "cz-e-sbirka-extra-20261204T065001Z",
+   "commits": {
+    "count": 3,
+    "from": "f49975696480d393b9aa467302d112ecba6c5efa",
+    "to": "44d19a1ed4505ec69f1d8ac21a666ba328ed0249"
+   },
    "corpus": "czechia/national/treaties-and-journal",
    "error": null,
-   "finished": "2026-12-03T06:55:51Z",
+   "finished": "2026-12-04T06:56:59Z",
    "flags": [],
    "gap": [],
-   "outcome": "no-change",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "sb/2026/242",
+     "sb/2026/243",
+     "sb/2026/244"
+    ],
     "changed": [],
     "removed": []
    },
    "requests": [
     {
-     "at": "2026-12-03T06:50:02Z",
-     "bytes": 180127561,
-     "etag": "abc8749-661b1ef211f98",
-     "last_modified": "Thu, 03 Dec 2026 02:58:29 GMT",
+     "at": "2026-12-04T06:50:02Z",
+     "bytes": 180138197,
+     "etag": "abcb0d5-661c62940e2a8",
+     "last_modified": "Fri, 04 Dec 2026 03:06:23 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/001PravniAktZneni.json.gz"
     },
     {
-     "at": "2026-12-03T06:50:02Z",
-     "bytes": 5497716,
-     "etag": "53e374-661b13e99abe0",
-     "last_modified": "Thu, 03 Dec 2026 02:09:07 GMT",
+     "at": "2026-12-04T06:50:02Z",
+     "bytes": 5498526,
+     "etag": "53e69e-661c59e2ed5a8",
+     "last_modified": "Fri, 04 Dec 2026 02:27:30 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/002PravniAkt.json.gz"
     },
     {
-     "at": "2026-12-03T06:50:02Z",
-     "bytes": 1238271125,
-     "etag": "49ce8495-661b35d8f6da8",
-     "last_modified": "Thu, 03 Dec 2026 04:40:56 GMT",
+     "at": "2026-12-04T06:50:03Z",
+     "bytes": 1244417245,
+     "etag": "4a2c4cdd-661c789615b08",
+     "last_modified": "Fri, 04 Dec 2026 04:44:51 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/003PravniAktZneniFragment.json.gz"
     },
     {
-     "at": "2026-12-03T06:50:03Z",
-     "bytes": 533710650,
-     "etag": "1fcfc73a-661b10fad4418",
-     "last_modified": "Thu, 03 Dec 2026 01:56:00 GMT",
+     "at": "2026-12-04T06:50:03Z",
+     "bytes": 533745301,
+     "etag": "1fd04e95-661c56fe220b0",
+     "last_modified": "Fri, 04 Dec 2026 02:14:33 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/004PravniAktFragment.json.gz"
     },
     {
-     "at": "2026-12-03T06:50:03Z",
-     "bytes": 6029470,
-     "etag": "5c009e-661b2ae585750",
-     "last_modified": "Thu, 03 Dec 2026 03:51:57 GMT",
+     "at": "2026-12-04T06:50:03Z",
+     "bytes": 6117487,
+     "etag": "5d586f-661c6e5e6d890",
+     "last_modified": "Fri, 04 Dec 2026 03:59:08 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/006PravniAktMetadata.json.gz"
     },
     {
-     "at": "2026-12-03T06:50:03Z",
-     "bytes": 20275280,
-     "etag": "1356050-661b156f119f8",
-     "last_modified": "Thu, 03 Dec 2026 02:15:56 GMT",
+     "at": "2026-12-04T06:50:04Z",
+     "bytes": 20276707,
+     "etag": "13565e3-661c5b4b20c78",
+     "last_modified": "Fri, 04 Dec 2026 02:33:48 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/007PravniAktKonsolidacniVazba.json.gz"
@@ -339,14 +347,22 @@
    "runner": "czechia-law watch/e-sbirka-extra.py (7be88a2604)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "sb/2026/242",
+     "sb/2026/243",
+     "sb/2026/244"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-03",
+   "snapshot": "2026-12-04",
    "source": "e-sbirka-extra",
-   "started": "2026-12-03T06:50:01Z",
-   "titles": {},
+   "started": "2026-12-04T06:50:01Z",
+   "titles": {
+    "sb/2026/242": "Sdělení Ministerstva zahraničních věcí o sjednání Dohody mezi Ministerstvem školství, mládeže a tělovýchovy České republiky a Ministerstvem školství Mongolska o",
+    "sb/2026/243": "Sdělení Ministerstva vnitra o vyhlášení nových a doplňovacích voleb",
+    "sb/2026/244": "Sdělení Ministerstva zahraničních věcí o sjednání Dohody mezi vládou České republiky a vládou Vietnamské socialistické republiky o spolupráci v oblasti školství"
+   },
    "unexplained": 0,
    "verify": {
     "corrections": 0,
@@ -377,7 +393,15 @@
     "new_versions_checked": 0,
     "ok": false,
     "prom_rendered_again": 14842,
-    "published_checked": [],
+    "published_checked": [
+     {
+      "batch": "sb-prom",
+      "commits": 3,
+      "mismatches": 0
+     }
+    ],
+    "restated": 0,
+    "stale_at_head_touched": 0,
     "versions_checked": 26821,
     "versions_differ": 18
    }
