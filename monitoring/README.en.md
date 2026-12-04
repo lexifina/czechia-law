@@ -4,13 +4,13 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Czechia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-03 05:42 UTC, e-Sbírka open data (Ministry of the Interior): 12 addresses read; 1 added, 3 changed, 4 removed; changes published; 9 not published, 0 of them with no reason. Flags: `flip-flop`.
+**Last check:** 2026-12-04 05:43 UTC, e-Sbírka open data (Ministry of the Interior): 12 addresses read; 3 added, 3 changed, 3 removed; changes published; 9 not published, 0 of them with no reason. Flags: `flip-flop`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [e-Sbírka open data (Ministry of the Interior)](https://opendata.eselpoint.gov.cz/datove-sady-esbirka/) | `sb/` | daily | 2026-12-03 05:42 UTC | changes published | watched |
+| [e-Sbírka open data (Ministry of the Interior)](https://opendata.eselpoint.gov.cz/datove-sady-esbirka/) | `sb/` | daily | 2026-12-04 05:43 UTC | changes published | watched |
 | [e-Sbírka: international treaties and the Official Journal](https://opendata.eselpoint.gov.cz/datove-sady-esbirka/) | `sbms/`, `ul/`, `sb/` | daily | 2026-12-03 06:55 UTC | no change | watched |
 | [Collection of Legal Regulations of Local and Regional Authorities](https://sbirkapp.gov.cz) | `local/` | daily | 2026-11-22 20:04 UTC | the check failed | watched: census once a week; regulations whose detail page has not been read yet are listed with no reason |
 | [EU Publications Office (Cellar)](https://publications.europa.eu) | `eu/` | weekly | — | — | not watched yet |
@@ -23,6 +23,7 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-04 05:30](checks/2026-12.md#cz-e-sbirka-20261204t053001z) | e-sbirka | 12 | 3 | 3 | 3 | 9 (0) | changes published `flip-flop` | [11](https://github.com/lexifina/czechia-law/compare/dd4f3311e59e...15c55eca80c0) |
 | [2026-12-03 06:50](checks/2026-12.md#cz-e-sbirka-extra-20261203t065001z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-03 05:30](checks/2026-12.md#cz-e-sbirka-20261203t053001z) | e-sbirka | 12 | 1 | 3 | 4 | 9 (0) | changes published `flip-flop` | [12](https://github.com/lexifina/czechia-law/compare/5255d6d70539...4780cf29a5be) |
 | [2026-12-02 06:50](checks/2026-12.md#cz-e-sbirka-extra-20261202t065001z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | no change | — |
