@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-05T06:56:59Z",
+ "generated": "2026-12-06T05:46:11Z",
  "last_success": {
   "courts": null,
-  "e-sbirka": "2026-12-05T05:43:01Z",
+  "e-sbirka": "2026-12-06T05:46:11Z",
   "e-sbirka-extra": "2026-12-05T06:56:58Z",
   "eu-cellar": null,
   "legislative-process": "2026-11-30T07:04:43Z",
@@ -20,15 +20,15 @@
     "repo": 18628,
     "source_in_scope": 18637
    },
-   "check_id": "cz-e-sbirka-20261205T053002Z",
+   "check_id": "cz-e-sbirka-20261206T053001Z",
    "commits": {
-    "count": 9,
-    "from": "ea5f6b5ed6404356281fe59cb2f82f4cc7ff9ff7",
-    "to": "e493baa7a119dc4f6087149df6ba9387b12fbc82"
+    "count": 6,
+    "from": "ddcb724f4c73f2bfc33d0170844c1f7cfd021ecd",
+    "to": "12a29edc27102fabd73e1c42726e6703a214f8f7"
    },
    "corpus": "czechia/national/acts",
    "error": null,
-   "finished": "2026-12-05T05:43:01Z",
+   "finished": "2026-12-06T05:46:11Z",
    "flags": [
     {
      "detail": "e-Sbírka's data alternates for: sb/2012/503",
@@ -86,11 +86,9 @@
    "published": {
     "added": [],
     "changed": [
-     "sb/2012/503",
-     "sb/2026/247"
+     "sb/2012/503"
     ],
     "removed": [
-     "sb/1948/180",
      "sb/2022/308",
      "sb/2024/63",
      "sb/2026/215"
@@ -98,110 +96,110 @@
    },
    "requests": [
     {
-     "at": "2026-12-05T05:30:02Z",
-     "bytes": 180155042,
-     "etag": "abcf2a2-661d9a4ef2b18",
-     "last_modified": "Sat, 05 Dec 2026 02:21:03 GMT",
+     "at": "2026-12-06T05:30:02Z",
+     "bytes": 180144003,
+     "etag": "abcc783-661ee6be66560",
+     "last_modified": "Sun, 06 Dec 2026 03:08:20 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/001PravniAktZneni.json.gz"
     },
     {
-     "at": "2026-12-05T05:30:02Z",
-     "bytes": 5499014,
-     "etag": "53e886-661d954b3bd58",
-     "last_modified": "Sat, 05 Dec 2026 01:58:37 GMT",
+     "at": "2026-12-06T05:30:02Z",
+     "bytes": 5499053,
+     "etag": "53e8ad-661edf2ff9720",
+     "last_modified": "Sun, 06 Dec 2026 02:34:32 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/002PravniAkt.json.gz"
     },
     {
-     "at": "2026-12-05T05:30:02Z",
-     "bytes": 1244027716,
-     "etag": "4a265b44-661dafa126fc8",
-     "last_modified": "Sat, 05 Dec 2026 03:56:26 GMT",
+     "at": "2026-12-06T05:30:02Z",
+     "bytes": 1242809827,
+     "etag": "4a13c5e3-661efcd101448",
+     "last_modified": "Sun, 06 Dec 2026 04:47:05 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/003PravniAktZneniFragment.json.gz"
     },
     {
-     "at": "2026-12-05T05:30:03Z",
-     "bytes": 533783103,
-     "etag": "1fd0e23f-661d91da55d30",
-     "last_modified": "Sat, 05 Dec 2026 01:43:13 GMT",
+     "at": "2026-12-06T05:30:02Z",
+     "bytes": 533784485,
+     "etag": "1fd0e7a5-661edba1c05b0",
+     "last_modified": "Sun, 06 Dec 2026 02:18:37 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/004PravniAktFragment.json.gz"
     },
     {
-     "at": "2026-12-05T05:30:03Z",
-     "bytes": 6019911,
-     "etag": "5bdb47-661da6b4e3420",
-     "last_modified": "Sat, 05 Dec 2026 03:16:31 GMT",
+     "at": "2026-12-06T05:30:03Z",
+     "bytes": 6024643,
+     "etag": "5bedc3-661ef3009e9d0",
+     "last_modified": "Sun, 06 Dec 2026 04:03:11 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/006PravniAktMetadata.json.gz"
     },
     {
-     "at": "2026-12-05T05:30:03Z",
-     "bytes": 20278864,
-     "etag": "1356e50-661d965baf648",
-     "last_modified": "Sat, 05 Dec 2026 02:03:22 GMT",
+     "at": "2026-12-06T05:30:03Z",
+     "bytes": 20279075,
+     "etag": "1356f23-661ee080b1658",
+     "last_modified": "Sun, 06 Dec 2026 02:40:25 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/007PravniAktKonsolidacniVazba.json.gz"
     },
     {
-     "at": "2026-12-05T05:30:21Z",
-     "bytes": 180155042,
-     "last_modified": "Sat, 05 Dec 2026 02:21:03 GMT",
+     "at": "2026-12-06T05:30:20Z",
+     "bytes": 180144003,
+     "last_modified": "Sun, 06 Dec 2026 03:08:20 GMT",
      "method": "GET",
-     "sha256": "53dd98c351cde058cd07865c8a06fce5ca7b1e1be0ef4890716f3720a6a8ba26",
+     "sha256": "3f59072f385abad978c5c0b250b21e7a112e55a86988626ba3bd48db031db242",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/001PravniAktZneni.json.gz"
     },
     {
-     "at": "2026-12-05T05:30:23Z",
-     "bytes": 5499014,
-     "last_modified": "Sat, 05 Dec 2026 01:58:37 GMT",
+     "at": "2026-12-06T05:30:22Z",
+     "bytes": 5499053,
+     "last_modified": "Sun, 06 Dec 2026 02:34:32 GMT",
      "method": "GET",
-     "sha256": "f29f387b7f395e2adfb84345079a03177268c6920a2280a88a4eef75645abdcf",
+     "sha256": "c277e2aecefc8687e4df72e1ac16af63a908bc69ece252ac227d0016add258b5",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/002PravniAkt.json.gz"
     },
     {
-     "at": "2026-12-05T05:32:25Z",
-     "bytes": 1244027716,
-     "last_modified": "Sat, 05 Dec 2026 03:56:26 GMT",
+     "at": "2026-12-06T05:32:16Z",
+     "bytes": 1242809827,
+     "last_modified": "Sun, 06 Dec 2026 04:47:05 GMT",
      "method": "GET",
-     "sha256": "4cf9f7daed65327d1a4fe2e5767f85e65a430fa9f4edcefcbc2575abe38898c7",
+     "sha256": "69447cd3572f11d09f979e00c9f6adc11ea515d039465a9c59ea57568d4ec115",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/003PravniAktZneniFragment.json.gz"
     },
     {
-     "at": "2026-12-05T05:33:17Z",
-     "bytes": 533783103,
-     "last_modified": "Sat, 05 Dec 2026 01:43:13 GMT",
+     "at": "2026-12-06T05:33:06Z",
+     "bytes": 533784485,
+     "last_modified": "Sun, 06 Dec 2026 02:18:37 GMT",
      "method": "GET",
-     "sha256": "7c9d84d7a1140dea43a08bf9459b208b7eddbefafad52f29bcc085ce9bdfe85c",
+     "sha256": "8874f373d7d42803565a4b36c6e1a330bd845e2f8fe1829235f39cf742d121d1",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/004PravniAktFragment.json.gz"
     },
     {
-     "at": "2026-12-05T05:33:19Z",
-     "bytes": 6019911,
-     "last_modified": "Sat, 05 Dec 2026 03:16:31 GMT",
+     "at": "2026-12-06T05:33:08Z",
+     "bytes": 6024643,
+     "last_modified": "Sun, 06 Dec 2026 04:03:11 GMT",
      "method": "GET",
-     "sha256": "e38d71834314b244aa942031faf2e6de9e1c3f01f490394b53b921e414a90ba6",
+     "sha256": "56ce79bc8bbbb5073c0afc0d12e3727a02175f65e86aee14b836d4b055009dc9",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/006PravniAktMetadata.json.gz"
     },
     {
-     "at": "2026-12-05T05:33:22Z",
-     "bytes": 20278864,
-     "last_modified": "Sat, 05 Dec 2026 02:03:22 GMT",
+     "at": "2026-12-06T05:33:11Z",
+     "bytes": 20279075,
+     "last_modified": "Sun, 06 Dec 2026 02:40:25 GMT",
      "method": "GET",
-     "sha256": "791affd15721ddcbcb087bddb1c5ab253f93a2c5cc5c6a77a546e2455966b3eb",
+     "sha256": "c8ac9b2d267e20aaf2fadd9eea0a579aa5502b8b4ac96505b5d2f7d6cb4513e6",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/007PravniAktKonsolidacniVazba.json.gz"
     }
@@ -209,23 +207,19 @@
    "runner": "czechia-law daily.py (bb5fe79a57)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "sb/2026/247"
-    ],
+    "added": [],
     "changed": [
-     "sb/2012/503",
-     "sb/2026/247"
+     "sb/2012/503"
     ],
     "removed": [
-     "sb/1948/180",
      "sb/2022/308",
      "sb/2024/63",
      "sb/2026/215"
     ]
    },
-   "snapshot": "2026-12-05",
+   "snapshot": "2026-12-06",
    "source": "e-sbirka",
-   "started": "2026-12-05T05:30:02Z",
+   "started": "2026-12-06T05:30:01Z",
    "titles": {
     "sb/2026/217": "Zákon, kterým se mění zákon č. 257/2016 Sb., o spotřebitelském úvěru, ve znění pozdějších předpisů, a další související zákony",
     "sb/2026/218": "Zákon o opatřeních ke snížení nákladů na zavádění sítí elektronických komunikací s velmi vysokou kapacitou",
@@ -243,7 +237,7 @@
     "ends_wrong": 0,
     "fidelity_mismatch": 0,
     "ok": true,
-    "sha": "e493baa7a119dc4f6087149df6ba9387b12fbc82",
+    "sha": "12a29edc27102fabd73e1c42726e6703a214f8f7",
     "versions_checked": 52551,
     "versions_differ": 0,
     "versions_without_file": 0
