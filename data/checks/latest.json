@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T06:56:27Z",
+ "generated": "2026-12-07T07:08:18Z",
  "last_success": {
   "courts": null,
   "e-sbirka": "2026-12-07T05:45:07Z",
   "e-sbirka-extra": "2026-12-07T06:56:26Z",
   "eu-cellar": null,
-  "legislative-process": "2026-11-30T07:04:43Z",
+  "legislative-process": "2026-12-07T07:08:17Z",
   "ndk": null,
   "regulators": null,
   "sppsu": "2026-11-22T20:04:34Z"
@@ -371,20 +371,20 @@
    "attempt": 1,
    "audit": null,
    "census": {
-    "newest_at_source": "navrhy/snemovna/2025/379",
-    "newest_in_repo": "navrhy/snemovna/2025/376",
-    "repo": 376,
-    "source_in_scope": 379
+    "newest_at_source": "navrhy/snemovna/2025/382",
+    "newest_in_repo": "navrhy/snemovna/2025/382",
+    "repo": 379,
+    "source_in_scope": 382
    },
-   "check_id": "cz-legislative-process-20261130T070001Z",
+   "check_id": "cz-legislative-process-20261207T070000Z",
    "commits": {
-    "count": 19,
-    "from": "d3f5dcebe9f6cccd7d3dd2442f4182b5fee367af",
-    "to": "f688a1e37d889634acfdfe5ca771ad5576d23809"
+    "count": 16,
+    "from": "57c855aa394ee51f545bf19ea54c2663cdeb1d1a",
+    "to": "a90929dac00a888dd3098d3812b1f48d3748b53f"
    },
    "corpus": "czechia/drafts",
    "error": null,
-   "finished": "2026-11-30T07:04:43Z",
+   "finished": "2026-12-07T07:08:17Z",
    "flags": [],
    "gap": [
     {
@@ -410,1106 +410,892 @@
    "outcome": "changed",
    "published": {
     "added": [
-     "navrhy/snemovna/2025/373",
-     "navrhy/snemovna/2025/374",
-     "navrhy/snemovna/2025/375",
-     "navrhy/snemovna/2025/376"
+     "navrhy/snemovna/2025/380",
+     "navrhy/snemovna/2025/381",
+     "navrhy/snemovna/2025/382"
     ],
     "changed": [
      "navrhy/data/bill-stages",
      "navrhy/data/bills",
+     "navrhy/data/senate-prints",
      "navrhy/data/votes/2025-poslanci",
-     "navrhy/snemovna/2025/14",
-     "navrhy/snemovna/2025/58",
-     "navrhy/snemovna/2025/69",
+     "navrhy/snemovna/2025/98",
+     "navrhy/snemovna/2025/114",
+     "navrhy/snemovna/2025/153",
+     "navrhy/snemovna/2025/216",
+     "navrhy/snemovna/2025/218",
+     "navrhy/snemovna/2025/279",
      "navrhy/snemovna/2025/300",
      "navrhy/snemovna/2025/301",
-     "navrhy/snemovna/2025/311",
-     "navrhy/snemovna/2025/344",
-     "navrhy/snemovna/2025/357",
-     "navrhy/snemovna/2025/365",
-     "navrhy/snemovna/2025/366",
+     "navrhy/snemovna/2025/324",
+     "navrhy/snemovna/2025/354",
      "navrhy/data/votes/2025"
     ],
     "removed": []
    },
    "requests": [
     {
-     "at": "2026-11-30T07:00:01Z",
-     "bytes": 424426,
-     "etag": "6b0cc940-679ea",
-     "last_modified": "Mon, 30 Nov 2026 00:54:24 GMT",
+     "at": "2026-12-07T07:00:08Z",
+     "bytes": 424432,
+     "etag": "6b1603c0-679f0",
+     "last_modified": "Mon, 07 Dec 2026 00:54:24 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/poslanci.zip"
     },
     {
-     "at": "2026-11-30T07:00:01Z",
-     "bytes": 4164268,
-     "etag": "6b0cc951-3f8aac",
-     "last_modified": "Mon, 30 Nov 2026 00:54:41 GMT",
+     "at": "2026-12-07T07:00:08Z",
+     "bytes": 4165765,
+     "etag": "6b1603d1-3f9085",
+     "last_modified": "Mon, 07 Dec 2026 00:54:41 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/tisky.zip"
     },
     {
-     "at": "2026-11-30T07:00:02Z",
-     "bytes": 393049,
-     "etag": "6b0cc952-5ff59",
-     "last_modified": "Mon, 30 Nov 2026 00:54:42 GMT",
+     "at": "2026-12-07T07:00:08Z",
+     "bytes": 393188,
+     "etag": "6b1603d1-5ffe4",
+     "last_modified": "Mon, 07 Dec 2026 00:54:41 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/sbirka.zip"
     },
     {
-     "at": "2026-11-30T07:00:02Z",
-     "bytes": 2759951,
-     "etag": "6b0cc952-2a1d0f",
-     "last_modified": "Mon, 30 Nov 2026 00:54:42 GMT",
+     "at": "2026-12-07T07:00:09Z",
+     "bytes": 2760504,
+     "etag": "6b1603d2-2a1f38",
+     "last_modified": "Mon, 07 Dec 2026 00:54:42 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/schuze.zip"
     },
     {
-     "at": "2026-11-30T07:00:03Z",
-     "bytes": 269407,
-     "etag": "6b0cc952-41c5f",
-     "last_modified": "Mon, 30 Nov 2026 00:54:42 GMT",
+     "at": "2026-12-07T07:00:10Z",
+     "bytes": 269521,
+     "etag": "6b1603d1-41cd1",
+     "last_modified": "Mon, 07 Dec 2026 00:54:41 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/se_tisk.zip"
     },
     {
-     "at": "2026-11-30T07:00:04Z",
-     "bytes": 2404499,
-     "etag": "6b0cc953-24b093",
-     "last_modified": "Mon, 30 Nov 2026 00:54:43 GMT",
+     "at": "2026-12-07T07:00:10Z",
+     "bytes": 2416454,
+     "etag": "6b1603d2-24df46",
+     "last_modified": "Mon, 07 Dec 2026 00:54:42 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/steno.zip"
     },
     {
-     "at": "2026-11-30T07:00:04Z",
-     "bytes": 143141,
-     "etag": "6b0cc952-22f25",
-     "last_modified": "Mon, 30 Nov 2026 00:54:42 GMT",
+     "at": "2026-12-07T07:00:11Z",
+     "bytes": 143711,
+     "etag": "6b1603d2-2315f",
+     "last_modified": "Mon, 07 Dec 2026 00:54:42 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/sd.zip"
     },
     {
-     "at": "2026-11-30T07:00:05Z",
+     "at": "2026-12-07T07:00:11Z",
      "bytes": 512663,
-     "etag": "6b0cc951-7d297",
-     "last_modified": "Mon, 30 Nov 2026 00:54:41 GMT",
+     "etag": "6b1603d1-7d297",
+     "last_modified": "Mon, 07 Dec 2026 00:54:41 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/interp.zip"
     },
     {
-     "at": "2026-11-30T07:00:05Z",
-     "bytes": 4502785,
-     "etag": "6b0cc951-44b501",
-     "last_modified": "Mon, 30 Nov 2026 00:54:41 GMT",
+     "at": "2026-12-07T07:00:12Z",
+     "bytes": 4489269,
+     "etag": "6b1603d0-448035",
+     "last_modified": "Mon, 07 Dec 2026 00:54:40 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-1993ps.zip"
     },
     {
-     "at": "2026-11-30T07:00:06Z",
-     "bytes": 4533113,
-     "etag": "6b0cc950-452b79",
-     "last_modified": "Mon, 30 Nov 2026 00:54:40 GMT",
+     "at": "2026-12-07T07:00:12Z",
+     "bytes": 4546113,
+     "etag": "6b1603cf-455e41",
+     "last_modified": "Mon, 07 Dec 2026 00:54:39 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-1996ps.zip"
     },
     {
-     "at": "2026-11-30T07:00:06Z",
-     "bytes": 8872815,
-     "etag": "6b0cc94e-87636f",
-     "last_modified": "Mon, 30 Nov 2026 00:54:38 GMT",
+     "at": "2026-12-07T07:00:13Z",
+     "bytes": 8897131,
+     "etag": "6b1603ce-87c26b",
+     "last_modified": "Mon, 07 Dec 2026 00:54:38 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-1998ps.zip"
     },
     {
-     "at": "2026-11-30T07:00:07Z",
-     "bytes": 9659239,
-     "etag": "6b0cc94c-936367",
-     "last_modified": "Mon, 30 Nov 2026 00:54:36 GMT",
+     "at": "2026-12-07T07:00:14Z",
+     "bytes": 9703525,
+     "etag": "6b1603cc-941065",
+     "last_modified": "Mon, 07 Dec 2026 00:54:36 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2002ps.zip"
     },
     {
-     "at": "2026-11-30T07:00:07Z",
-     "bytes": 6389569,
-     "etag": "6b0cc949-617f41",
-     "last_modified": "Mon, 30 Nov 2026 00:54:33 GMT",
+     "at": "2026-12-07T07:00:14Z",
+     "bytes": 6386912,
+     "etag": "6b1603c9-6174e0",
+     "last_modified": "Mon, 07 Dec 2026 00:54:33 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2006ps.zip"
     },
     {
-     "at": "2026-11-30T07:00:08Z",
-     "bytes": 5013351,
-     "etag": "6b0cc948-4c7f67",
-     "last_modified": "Mon, 30 Nov 2026 00:54:32 GMT",
+     "at": "2026-12-07T07:00:15Z",
+     "bytes": 5025255,
+     "etag": "6b1603c7-4cade7",
+     "last_modified": "Mon, 07 Dec 2026 00:54:31 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2010ps.zip"
     },
     {
-     "at": "2026-11-30T07:00:08Z",
-     "bytes": 6318527,
-     "etag": "6b0cc946-6069bf",
-     "last_modified": "Mon, 30 Nov 2026 00:54:30 GMT",
+     "at": "2026-12-07T07:00:16Z",
+     "bytes": 6348352,
+     "etag": "6b1603c6-60de40",
+     "last_modified": "Mon, 07 Dec 2026 00:54:30 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2013ps.zip"
     },
     {
-     "at": "2026-11-30T07:00:09Z",
-     "bytes": 7054515,
-     "etag": "6b0cc945-6ba4b3",
-     "last_modified": "Mon, 30 Nov 2026 00:54:29 GMT",
+     "at": "2026-12-07T07:00:16Z",
+     "bytes": 7059751,
+     "etag": "6b1603c4-6bb927",
+     "last_modified": "Mon, 07 Dec 2026 00:54:28 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2017ps.zip"
     },
     {
-     "at": "2026-11-30T07:00:09Z",
-     "bytes": 6543427,
-     "etag": "6b0cc943-63d843",
-     "last_modified": "Mon, 30 Nov 2026 00:54:27 GMT",
+     "at": "2026-12-07T07:00:17Z",
+     "bytes": 6444349,
+     "etag": "6b1603c2-62553d",
+     "last_modified": "Mon, 07 Dec 2026 00:54:26 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2021ps.zip"
     },
     {
-     "at": "2026-11-30T07:00:09Z",
-     "bytes": 3513271,
-     "etag": "6b0cc941-359bb7",
-     "last_modified": "Mon, 30 Nov 2026 00:54:25 GMT",
+     "at": "2026-12-07T07:00:17Z",
+     "bytes": 3660199,
+     "etag": "6b1603c1-37d9a7",
+     "last_modified": "Mon, 07 Dec 2026 00:54:25 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2025ps.zip"
     },
     {
-     "at": "2026-11-30T07:00:10Z",
-     "bytes": 424426,
-     "last_modified": "Mon, 30 Nov 2026 00:54:24 GMT",
+     "at": "2026-12-07T07:00:18Z",
+     "bytes": 424432,
+     "last_modified": "Mon, 07 Dec 2026 00:54:24 GMT",
      "method": "GET",
-     "sha256": "8f88563e0f2a8acbcc93421cb7919c68d3d37da58cbe85e291e46b74d85f3617",
+     "sha256": "95f7abf86d487f3ab5f18895b142d1b2d6e0c4e8da71df177dc5a25e4415d3f4",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/poslanci.zip"
     },
     {
-     "at": "2026-11-30T07:00:13Z",
-     "bytes": 4164268,
-     "last_modified": "Mon, 30 Nov 2026 00:54:41 GMT",
+     "at": "2026-12-07T07:00:29Z",
+     "bytes": 4165765,
+     "last_modified": "Mon, 07 Dec 2026 00:54:41 GMT",
      "method": "GET",
-     "sha256": "59f94873933c353ee01c8dbe011057c6b186b001e08b1d5915d687bf78a3d86c",
+     "sha256": "c7b270492d634e007adb90303374d1b7b4d751db719216ba42ef68bb66adac7a",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/tisky.zip"
     },
     {
-     "at": "2026-11-30T07:00:14Z",
-     "bytes": 393049,
-     "last_modified": "Mon, 30 Nov 2026 00:54:42 GMT",
+     "at": "2026-12-07T07:00:30Z",
+     "bytes": 393188,
+     "last_modified": "Mon, 07 Dec 2026 00:54:41 GMT",
      "method": "GET",
-     "sha256": "20252d6e4574d6258d0f27602886f54879be0bfb8d76c97aefa17e73535e0418",
+     "sha256": "86eee9ff598223938099ece84ce737cbd7c00bdf11be48e877569756b89a8eb2",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/sbirka.zip"
     },
     {
-     "at": "2026-11-30T07:00:15Z",
-     "bytes": 2759951,
-     "last_modified": "Mon, 30 Nov 2026 00:54:42 GMT",
+     "at": "2026-12-07T07:00:32Z",
+     "bytes": 2760504,
+     "last_modified": "Mon, 07 Dec 2026 00:54:42 GMT",
      "method": "GET",
-     "sha256": "2eacbebbf42656cbb2545910003022a15c420e7af2eb681622b3a51e082086be",
+     "sha256": "1b5bec14cc868ab087fbb2ccb0f2537cfb3d4446d1f328bdbf370cb837ba5d5b",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/schuze.zip"
     },
     {
-     "at": "2026-11-30T07:00:16Z",
-     "bytes": 269407,
-     "last_modified": "Mon, 30 Nov 2026 00:54:42 GMT",
+     "at": "2026-12-07T07:00:33Z",
+     "bytes": 269521,
+     "last_modified": "Mon, 07 Dec 2026 00:54:41 GMT",
      "method": "GET",
-     "sha256": "3a4ef71bbb5de380df61e62a07be150adb44596b16d1f687a96d72faee197326",
+     "sha256": "2aff03bd2e79d3a46a0ccb90480a36cb851785e29d31101e017eec20daa2d0b0",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/se_tisk.zip"
     },
     {
-     "at": "2026-11-30T07:00:17Z",
-     "bytes": 2404499,
-     "last_modified": "Mon, 30 Nov 2026 00:54:43 GMT",
+     "at": "2026-12-07T07:00:36Z",
+     "bytes": 2416454,
+     "last_modified": "Mon, 07 Dec 2026 00:54:42 GMT",
      "method": "GET",
-     "sha256": "7986cdd77f3211d258b9f91ce4cea04a0562755558ae130ed2e9d3ca193ebf5e",
+     "sha256": "73194046f6fc102a7320d227707b8851710cf577eb14056c003a3058296db73c",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/steno.zip"
     },
     {
-     "at": "2026-11-30T07:00:18Z",
-     "bytes": 143141,
-     "last_modified": "Mon, 30 Nov 2026 00:54:42 GMT",
+     "at": "2026-12-07T07:00:37Z",
+     "bytes": 143711,
+     "last_modified": "Mon, 07 Dec 2026 00:54:42 GMT",
      "method": "GET",
-     "sha256": "13946281c4c8e4baccbf42ad1252e527f35877edb3f626001017dfceb656d858",
+     "sha256": "3574f01dd52c14bb2974eca60a2d137c3816a82f737b83cd5b2ddbb42d808e28",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/sd.zip"
     },
     {
-     "at": "2026-11-30T07:00:19Z",
+     "at": "2026-12-07T07:00:38Z",
      "bytes": 512663,
-     "last_modified": "Mon, 30 Nov 2026 00:54:41 GMT",
+     "last_modified": "Mon, 07 Dec 2026 00:54:41 GMT",
      "method": "GET",
-     "sha256": "ec6a0a5059684b068749fc30782d1e4c4aad7527264b57f51e9f7a60686b3218",
+     "sha256": "619adfa695f11968f1dd3e0889f320e73d6b3a3d6ddec218607bb1aaed573928",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/interp.zip"
     },
     {
-     "at": "2026-11-30T07:00:21Z",
-     "bytes": 4502785,
-     "last_modified": "Mon, 30 Nov 2026 00:54:41 GMT",
+     "at": "2026-12-07T07:00:45Z",
+     "bytes": 4489269,
+     "last_modified": "Mon, 07 Dec 2026 00:54:40 GMT",
      "method": "GET",
-     "sha256": "94cddbb0a9be46a033991a5309d0c14a95bfdd7ef663dcd9b1b5a7beb71fc04a",
+     "sha256": "f1b2c0f2063234072e7ce3a6bd5af53ec77ee7421d4ec544a9b8e85115a43f22",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-1993ps.zip"
     },
     {
-     "at": "2026-11-30T07:00:23Z",
-     "bytes": 4533113,
-     "last_modified": "Mon, 30 Nov 2026 00:54:40 GMT",
+     "at": "2026-12-07T07:00:49Z",
+     "bytes": 4546113,
+     "last_modified": "Mon, 07 Dec 2026 00:54:39 GMT",
      "method": "GET",
-     "sha256": "ffe5f76feef40a782c93a085936694271a4232569fd4df72ed59c055672bf0a1",
+     "sha256": "66c3eb996bdeeac8c5fa976d60f15306913e1eb2307bdba4c357c3d63a57605b",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-1996ps.zip"
     },
     {
-     "at": "2026-11-30T07:00:27Z",
-     "bytes": 8872815,
-     "last_modified": "Mon, 30 Nov 2026 00:54:38 GMT",
+     "at": "2026-12-07T07:00:54Z",
+     "bytes": 8897131,
+     "last_modified": "Mon, 07 Dec 2026 00:54:38 GMT",
      "method": "GET",
-     "sha256": "89a37a827c0353686c0768255617c8d5381ebed9c9007b1e4a62b11b8091e72c",
+     "sha256": "e01dea316b99d052d4b76e6c6d7c573767f8eba5c2eb3d5e75e9c4b630b999dc",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-1998ps.zip"
     },
     {
-     "at": "2026-11-30T07:00:31Z",
-     "bytes": 9659239,
-     "last_modified": "Mon, 30 Nov 2026 00:54:36 GMT",
+     "at": "2026-12-07T07:00:58Z",
+     "bytes": 9703525,
+     "last_modified": "Mon, 07 Dec 2026 00:54:36 GMT",
      "method": "GET",
-     "sha256": "2447d45a8a5f3ba688e02547b00b679ae68e7005a43a91eeebbf8cba738b6686",
+     "sha256": "927eef55df87b6ba93c78257027565b226cbf9b4378b6d573ca957645c247072",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2002ps.zip"
     },
     {
-     "at": "2026-11-30T07:00:32Z",
-     "bytes": 6389569,
-     "last_modified": "Mon, 30 Nov 2026 00:54:33 GMT",
+     "at": "2026-12-07T07:01:00Z",
+     "bytes": 6386912,
+     "last_modified": "Mon, 07 Dec 2026 00:54:33 GMT",
      "method": "GET",
-     "sha256": "c62c9f8187db300d099cced551bd1480e7f9544d0cd28a1c9e207874370ca487",
+     "sha256": "a5f7f8a1c4d40859b5e692c5a469e988b2433810ff5e433d9426163b6b8766bd",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2006ps.zip"
     },
     {
-     "at": "2026-11-30T07:00:34Z",
-     "bytes": 5013351,
-     "last_modified": "Mon, 30 Nov 2026 00:54:32 GMT",
+     "at": "2026-12-07T07:01:02Z",
+     "bytes": 5025255,
+     "last_modified": "Mon, 07 Dec 2026 00:54:31 GMT",
      "method": "GET",
-     "sha256": "587e93076c729f6301799b6131b57587f008ec168862d90850e242868f452c88",
+     "sha256": "cfde97532b5368740780b0c2fbf9e424c887c89838c481d0fedacd13f5f124de",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2010ps.zip"
     },
     {
-     "at": "2026-11-30T07:00:36Z",
-     "bytes": 6318527,
-     "last_modified": "Mon, 30 Nov 2026 00:54:30 GMT",
+     "at": "2026-12-07T07:01:05Z",
+     "bytes": 6348352,
+     "last_modified": "Mon, 07 Dec 2026 00:54:30 GMT",
      "method": "GET",
-     "sha256": "43e8cabbbeda9cad9f91ec6a0fb3b0af409530b99b0ac5131a237f5ab8201f50",
+     "sha256": "a5784bed49cf7080e83234510ea66aeaae1a84dde6348cf054b78a96ff8db786",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2013ps.zip"
     },
     {
-     "at": "2026-11-30T07:00:38Z",
-     "bytes": 7054515,
-     "last_modified": "Mon, 30 Nov 2026 00:54:29 GMT",
+     "at": "2026-12-07T07:01:09Z",
+     "bytes": 7059751,
+     "last_modified": "Mon, 07 Dec 2026 00:54:28 GMT",
      "method": "GET",
-     "sha256": "db44b0a03b5179c6c4aa3bc83d0b3eada4dbed059e64562df8df1991b2c7960f",
+     "sha256": "70fd8502ae37b8908e72a82da9649329fdc336259664b1e615b3c8eb92f79f8a",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2017ps.zip"
     },
     {
-     "at": "2026-11-30T07:00:40Z",
-     "bytes": 6543427,
-     "last_modified": "Mon, 30 Nov 2026 00:54:27 GMT",
+     "at": "2026-12-07T07:01:22Z",
+     "bytes": 6444349,
+     "last_modified": "Mon, 07 Dec 2026 00:54:26 GMT",
      "method": "GET",
-     "sha256": "73937ca4c016107868f36619470cd393c57a07f2fa5a84f6809cee441863a1e0",
+     "sha256": "03e2616991a59272e266dcbbf038f9196ef92d07716f527a595247499f3a13cf",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2021ps.zip"
     },
     {
-     "at": "2026-11-30T07:00:42Z",
-     "bytes": 3513271,
-     "last_modified": "Mon, 30 Nov 2026 00:54:25 GMT",
+     "at": "2026-12-07T07:01:25Z",
+     "bytes": 3660199,
+     "last_modified": "Mon, 07 Dec 2026 00:54:25 GMT",
      "method": "GET",
-     "sha256": "ea2bd99ae87da11192fd7dc9f139be0427c4e3f5e20c57953101495174b1445d",
+     "sha256": "4a813c133e30c3d0dddec35564632f59e7b5f4598e5650ab43c6cb90bb6e8ee1",
      "status": 200,
      "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2025ps.zip"
     },
     {
-     "at": "2026-11-30T07:02:51Z",
+     "at": "2026-12-07T07:04:15Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=14"
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=46"
     },
     {
-     "at": "2026-11-30T07:02:51Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=14&ct1=4"
-    },
-    {
-     "at": "2026-11-30T07:02:51Z",
-     "bytes": 243522,
-     "last_modified": "Thu, 26 Nov 2026 13:16:01 GMT",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283425"
-    },
-    {
-     "at": "2026-11-30T07:02:52Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=14&ct1=5"
-    },
-    {
-     "at": "2026-11-30T07:02:52Z",
-     "bytes": 1022601,
-     "last_modified": "Thu, 26 Nov 2026 13:17:42 GMT",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283428"
-    },
-    {
-     "at": "2026-11-30T07:02:54Z",
+     "at": "2026-12-07T07:04:16Z",
      "method": "GET",
      "status": 200,
      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=48"
     },
     {
-     "at": "2026-11-30T07:02:54Z",
+     "at": "2026-12-07T07:04:17Z",
      "method": "GET",
      "status": 200,
      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=52"
     },
     {
-     "at": "2026-11-30T07:02:55Z",
+     "at": "2026-12-07T07:04:18Z",
      "method": "GET",
      "status": 200,
      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=53"
     },
     {
-     "at": "2026-11-30T07:02:55Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=58"
-    },
-    {
-     "at": "2026-11-30T07:02:55Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=58&ct1=4"
-    },
-    {
-     "at": "2026-11-30T07:02:55Z",
-     "bytes": 204384,
-     "last_modified": "Thu, 26 Nov 2026 13:21:01 GMT",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283431"
-    },
-    {
-     "at": "2026-11-30T07:02:56Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=58&ct1=5"
-    },
-    {
-     "at": "2026-11-30T07:02:56Z",
-     "bytes": 1016749,
-     "last_modified": "Thu, 26 Nov 2026 13:22:39 GMT",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283434"
-    },
-    {
-     "at": "2026-11-30T07:02:58Z",
+     "at": "2026-12-07T07:04:18Z",
      "method": "GET",
      "status": 200,
      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=62"
     },
     {
-     "at": "2026-11-30T07:02:59Z",
+     "at": "2026-12-07T07:04:18Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=69"
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=98"
     },
     {
-     "at": "2026-11-30T07:02:59Z",
+     "at": "2026-12-07T07:04:19Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=69&ct1=10"
+     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=98&ct1=3"
     },
     {
-     "at": "2026-11-30T07:02:59Z",
-     "bytes": 313165,
-     "last_modified": "Thu, 26 Nov 2026 13:26:48 GMT",
+     "at": "2026-12-07T07:04:20Z",
+     "bytes": 115916,
+     "last_modified": "Thu, 03 Dec 2026 16:54:55 GMT",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283437"
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283842"
     },
     {
-     "at": "2026-11-30T07:02:59Z",
+     "at": "2026-12-07T07:04:20Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=69&ct1=11"
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=114"
     },
     {
-     "at": "2026-11-30T07:03:00Z",
-     "bytes": 965702,
-     "last_modified": "Thu, 26 Nov 2026 13:29:39 GMT",
+     "at": "2026-12-07T07:04:21Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283440"
+     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=114&ct1=4"
     },
     {
-     "at": "2026-11-30T07:03:00Z",
+     "at": "2026-12-07T07:04:21Z",
+     "bytes": 163030,
+     "last_modified": "Thu, 03 Dec 2026 14:22:16 GMT",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=179"
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283810"
     },
     {
-     "at": "2026-11-30T07:03:01Z",
+     "at": "2026-12-07T07:04:22Z",
+     "method": "GET",
+     "status": 200,
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=115"
+    },
+    {
+     "at": "2026-12-07T07:04:22Z",
+     "method": "GET",
+     "status": 200,
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=153"
+    },
+    {
+     "at": "2026-12-07T07:04:22Z",
+     "method": "GET",
+     "status": 200,
+     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=153&ct1=2"
+    },
+    {
+     "at": "2026-12-07T07:04:23Z",
+     "bytes": 146177,
+     "last_modified": "Fri, 04 Dec 2026 09:24:14 GMT",
+     "method": "GET",
+     "status": 200,
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283854"
+    },
+    {
+     "at": "2026-12-07T07:04:24Z",
+     "method": "GET",
+     "status": 200,
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=171"
+    },
+    {
+     "at": "2026-12-07T07:04:25Z",
+     "method": "GET",
+     "status": 200,
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=181"
+    },
+    {
+     "at": "2026-12-07T07:04:26Z",
      "method": "GET",
      "status": 200,
      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=210"
     },
     {
-     "at": "2026-11-30T07:03:01Z",
+     "at": "2026-12-07T07:04:26Z",
+     "method": "GET",
+     "status": 200,
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=213"
+    },
+    {
+     "at": "2026-12-07T07:04:28Z",
      "method": "GET",
      "status": 200,
      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=216"
     },
     {
-     "at": "2026-11-30T07:03:01Z",
+     "at": "2026-12-07T07:04:30Z",
+     "method": "GET",
+     "status": 200,
+     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=216&ct1=3"
+    },
+    {
+     "at": "2026-12-07T07:04:31Z",
+     "bytes": 261205,
+     "last_modified": "Tue, 01 Dec 2026 19:29:20 GMT",
+     "method": "GET",
+     "status": 200,
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283672"
+    },
+    {
+     "at": "2026-12-07T07:04:41Z",
+     "method": "GET",
+     "status": 200,
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=218"
+    },
+    {
+     "at": "2026-12-07T07:04:42Z",
+     "method": "GET",
+     "status": 200,
+     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=218&ct1=3"
+    },
+    {
+     "at": "2026-12-07T07:04:42Z",
+     "bytes": 93529,
+     "last_modified": "Thu, 03 Dec 2026 14:02:31 GMT",
+     "method": "GET",
+     "status": 200,
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283805"
+    },
+    {
+     "at": "2026-12-07T07:04:44Z",
+     "method": "GET",
+     "status": 200,
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=222"
+    },
+    {
+     "at": "2026-12-07T07:04:44Z",
      "method": "GET",
      "status": 200,
      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=235"
     },
     {
-     "at": "2026-11-30T07:03:01Z",
+     "at": "2026-12-07T07:04:44Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=259"
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=269"
     },
     {
-     "at": "2026-11-30T07:03:02Z",
+     "at": "2026-12-07T07:04:45Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=263"
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=270"
     },
     {
-     "at": "2026-11-30T07:03:02Z",
+     "at": "2026-12-07T07:04:46Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=271"
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=274"
     },
     {
-     "at": "2026-11-30T07:03:03Z",
+     "at": "2026-12-07T07:04:46Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=272"
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=278"
     },
     {
-     "at": "2026-11-30T07:03:03Z",
+     "at": "2026-12-07T07:04:47Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=281"
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=279"
     },
     {
-     "at": "2026-11-30T07:03:03Z",
+     "at": "2026-12-07T07:04:48Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=287"
+     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=279&ct1=3"
     },
     {
-     "at": "2026-11-30T07:03:03Z",
+     "at": "2026-12-07T07:04:49Z",
+     "bytes": 84597,
+     "last_modified": "Thu, 03 Dec 2026 14:28:27 GMT",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=288"
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283813"
     },
     {
-     "at": "2026-11-30T07:03:04Z",
+     "at": "2026-12-07T07:04:52Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=296"
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=295"
     },
     {
-     "at": "2026-11-30T07:03:04Z",
+     "at": "2026-12-07T07:04:53Z",
      "method": "GET",
      "status": 200,
      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=300"
     },
     {
-     "at": "2026-11-30T07:03:04Z",
+     "at": "2026-12-07T07:04:53Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=300&ct1=2"
+     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=300&ct1=3"
     },
     {
-     "at": "2026-11-30T07:03:04Z",
-     "bytes": 492889,
-     "last_modified": "Fri, 27 Nov 2026 11:57:50 GMT",
+     "at": "2026-12-07T07:04:55Z",
+     "bytes": 104444,
+     "last_modified": "Tue, 01 Dec 2026 14:16:01 GMT",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283497"
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283663"
     },
     {
-     "at": "2026-11-30T07:03:05Z",
+     "at": "2026-12-07T07:05:03Z",
      "method": "GET",
      "status": 200,
      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=301"
     },
     {
-     "at": "2026-11-30T07:03:05Z",
+     "at": "2026-12-07T07:05:05Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=301&ct1=4"
+     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=301&ct1=5"
     },
     {
-     "at": "2026-11-30T07:03:05Z",
-     "bytes": 99854,
-     "last_modified": "Thu, 26 Nov 2026 21:19:08 GMT",
+     "at": "2026-12-07T07:05:10Z",
+     "bytes": 96687,
+     "last_modified": "Tue, 01 Dec 2026 14:09:05 GMT",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283453"
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283660"
     },
     {
-     "at": "2026-11-30T07:03:06Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=303"
-    },
-    {
-     "at": "2026-11-30T07:03:06Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=304"
-    },
-    {
-     "at": "2026-11-30T07:03:06Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=305"
-    },
-    {
-     "at": "2026-11-30T07:03:06Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=306"
-    },
-    {
-     "at": "2026-11-30T07:03:07Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=307"
-    },
-    {
-     "at": "2026-11-30T07:03:07Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=308"
-    },
-    {
-     "at": "2026-11-30T07:03:07Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=310"
-    },
-    {
-     "at": "2026-11-30T07:03:08Z",
+     "at": "2026-12-07T07:05:11Z",
      "method": "GET",
      "status": 200,
      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=311"
     },
     {
-     "at": "2026-11-30T07:03:08Z",
+     "at": "2026-12-07T07:05:11Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=311&ct1=4"
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=316"
     },
     {
-     "at": "2026-11-30T07:03:08Z",
-     "bytes": 97713,
-     "last_modified": "Tue, 24 Nov 2026 09:38:16 GMT",
+     "at": "2026-12-07T07:05:12Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282959"
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=321"
     },
     {
-     "at": "2026-11-30T07:03:08Z",
+     "at": "2026-12-07T07:05:14Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=312"
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=323"
     },
     {
-     "at": "2026-11-30T07:03:09Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=315"
-    },
-    {
-     "at": "2026-11-30T07:03:09Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=319"
-    },
-    {
-     "at": "2026-11-30T07:03:09Z",
+     "at": "2026-12-07T07:05:14Z",
      "method": "GET",
      "status": 200,
      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=324"
     },
     {
-     "at": "2026-11-30T07:03:10Z",
+     "at": "2026-12-07T07:05:15Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=326"
+     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=324&ct1=4"
     },
     {
-     "at": "2026-11-30T07:03:10Z",
+     "at": "2026-12-07T07:05:17Z",
+     "bytes": 83444,
+     "last_modified": "Mon, 30 Nov 2026 17:40:05 GMT",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=328"
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283592"
     },
     {
-     "at": "2026-11-30T07:03:11Z",
+     "at": "2026-12-07T07:05:18Z",
+     "bytes": 63227,
+     "last_modified": "Mon, 30 Nov 2026 17:40:05 GMT",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=333"
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283594"
     },
     {
-     "at": "2026-11-30T07:03:11Z",
+     "at": "2026-12-07T07:05:19Z",
+     "bytes": 79948,
+     "last_modified": "Mon, 30 Nov 2026 17:40:05 GMT",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=334"
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283596"
     },
     {
-     "at": "2026-11-30T07:03:11Z",
+     "at": "2026-12-07T07:05:20Z",
+     "bytes": 793073,
+     "last_modified": "Mon, 30 Nov 2026 17:40:05 GMT",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=335"
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283598"
     },
     {
-     "at": "2026-11-30T07:03:11Z",
+     "at": "2026-12-07T07:05:27Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=336"
+     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=324&ct1=5"
     },
     {
-     "at": "2026-11-30T07:03:12Z",
+     "at": "2026-12-07T07:05:27Z",
+     "bytes": 62806,
+     "last_modified": "Mon, 30 Nov 2026 17:48:20 GMT",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=337"
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283601"
     },
     {
-     "at": "2026-11-30T07:03:12Z",
+     "at": "2026-12-07T07:05:28Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=339"
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=325"
     },
     {
-     "at": "2026-11-30T07:03:12Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=340"
-    },
-    {
-     "at": "2026-11-30T07:03:12Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=341"
-    },
-    {
-     "at": "2026-11-30T07:03:13Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=343"
-    },
-    {
-     "at": "2026-11-30T07:03:13Z",
+     "at": "2026-12-07T07:05:28Z",
      "method": "GET",
      "status": 200,
      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=344"
     },
     {
-     "at": "2026-11-30T07:03:14Z",
+     "at": "2026-12-07T07:05:29Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=344&ct1=1"
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=354"
     },
     {
-     "at": "2026-11-30T07:03:14Z",
-     "bytes": 121137,
-     "last_modified": "Fri, 27 Nov 2026 13:43:02 GMT",
+     "at": "2026-12-07T07:05:30Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283507"
+     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=354&ct1=1"
     },
     {
-     "at": "2026-11-30T07:03:14Z",
+     "at": "2026-12-07T07:05:31Z",
+     "bytes": 92758,
+     "last_modified": "Thu, 03 Dec 2026 09:34:18 GMT",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=346"
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283766"
     },
     {
-     "at": "2026-11-30T07:03:14Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=356"
-    },
-    {
-     "at": "2026-11-30T07:03:15Z",
+     "at": "2026-12-07T07:05:34Z",
      "method": "GET",
      "status": 200,
      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=357"
     },
     {
-     "at": "2026-11-30T07:03:15Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=357&ct1=1"
-    },
-    {
-     "at": "2026-11-30T07:03:15Z",
-     "bytes": 90911,
-     "last_modified": "Thu, 26 Nov 2026 12:39:50 GMT",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283422"
-    },
-    {
-     "at": "2026-11-30T07:03:15Z",
+     "at": "2026-12-07T07:05:35Z",
      "method": "GET",
      "status": 200,
      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=365"
     },
     {
-     "at": "2026-11-30T07:03:16Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=365&ct1=1"
-    },
-    {
-     "at": "2026-11-30T07:03:16Z",
-     "bytes": 99119,
-     "last_modified": "Wed, 25 Nov 2026 12:53:58 GMT",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283260"
-    },
-    {
-     "at": "2026-11-30T07:03:16Z",
+     "at": "2026-12-07T07:05:37Z",
      "method": "GET",
      "status": 200,
      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=366"
     },
     {
-     "at": "2026-11-30T07:03:16Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=366&ct1=1"
-    },
-    {
-     "at": "2026-11-30T07:03:17Z",
-     "bytes": 97897,
-     "last_modified": "Wed, 25 Nov 2026 12:51:03 GMT",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283257"
-    },
-    {
-     "at": "2026-11-30T07:03:17Z",
+     "at": "2026-12-07T07:05:38Z",
      "method": "GET",
      "status": 200,
      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=367"
     },
     {
-     "at": "2026-11-30T07:03:17Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=368"
-    },
-    {
-     "at": "2026-11-30T07:03:17Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=369"
-    },
-    {
-     "at": "2026-11-30T07:03:18Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=373"
-    },
-    {
-     "at": "2026-11-30T07:03:18Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=373&ct1=0"
-    },
-    {
-     "at": "2026-11-30T07:03:18Z",
-     "bytes": 1229148,
-     "last_modified": "Fri, 20 Nov 2026 09:26:29 GMT",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282820"
-    },
-    {
-     "at": "2026-11-30T07:03:19Z",
-     "bytes": 411351,
-     "last_modified": "Fri, 20 Nov 2026 09:26:29 GMT",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282822"
-    },
-    {
-     "at": "2026-11-30T07:03:19Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=374"
-    },
-    {
-     "at": "2026-11-30T07:03:20Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=374&ct1=0"
-    },
-    {
-     "at": "2026-11-30T07:03:20Z",
-     "bytes": 767800,
-     "last_modified": "Mon, 23 Nov 2026 09:35:42 GMT",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282862"
-    },
-    {
-     "at": "2026-11-30T07:03:20Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=375"
-    },
-    {
-     "at": "2026-11-30T07:03:20Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=375&ct1=0"
-    },
-    {
-     "at": "2026-11-30T07:03:21Z",
-     "bytes": 821498,
-     "last_modified": "Tue, 24 Nov 2026 11:32:00 GMT",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282978"
-    },
-    {
-     "at": "2026-11-30T07:03:21Z",
-     "bytes": 422003,
-     "last_modified": "Tue, 24 Nov 2026 11:32:00 GMT",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282980"
-    },
-    {
-     "at": "2026-11-30T07:03:22Z",
-     "bytes": 316192,
-     "last_modified": "Tue, 24 Nov 2026 11:32:00 GMT",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282982"
-    },
-    {
-     "at": "2026-11-30T07:03:22Z",
+     "at": "2026-12-07T07:05:40Z",
      "method": "GET",
      "status": 200,
      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=376"
     },
     {
-     "at": "2026-11-30T07:03:23Z",
+     "at": "2026-12-07T07:05:42Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=376&ct1=0"
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=380"
     },
     {
-     "at": "2026-11-30T07:03:23Z",
-     "bytes": 648523,
-     "last_modified": "Thu, 26 Nov 2026 09:23:11 GMT",
+     "at": "2026-12-07T07:05:44Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392"
+     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=380&ct1=0"
     },
     {
-     "at": "2026-11-30T07:03:23Z",
-     "bytes": 212174,
-     "last_modified": "Thu, 26 Nov 2026 09:23:11 GMT",
+     "at": "2026-12-07T07:05:45Z",
+     "bytes": 718320,
+     "last_modified": "Mon, 30 Nov 2026 12:27:47 GMT",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283394"
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283583"
     },
     {
-     "at": "2026-11-30T07:03:24Z",
+     "at": "2026-12-07T07:05:51Z",
+     "bytes": 406963,
+     "last_modified": "Mon, 30 Nov 2026 12:27:47 GMT",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=377"
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283585"
     },
     {
-     "at": "2026-11-30T07:03:24Z",
+     "at": "2026-12-07T07:05:53Z",
+     "bytes": 830570,
+     "last_modified": "Mon, 30 Nov 2026 12:27:47 GMT",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=377&ct1=0"
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283587"
     },
     {
-     "at": "2026-11-30T07:03:24Z",
-     "bytes": 57260,
-     "last_modified": "Thu, 26 Nov 2026 12:28:48 GMT",
+     "at": "2026-12-07T07:06:06Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283413"
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=381"
     },
     {
-     "at": "2026-11-30T07:03:24Z",
-     "bytes": 1433563,
-     "last_modified": "Thu, 26 Nov 2026 12:28:48 GMT",
+     "at": "2026-12-07T07:06:06Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283414"
+     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=381&ct1=0"
     },
     {
-     "at": "2026-11-30T07:03:25Z",
-     "bytes": 1260974,
-     "last_modified": "Thu, 26 Nov 2026 12:28:48 GMT",
+     "at": "2026-12-07T07:06:07Z",
+     "bytes": 599375,
+     "last_modified": "Wed, 02 Dec 2026 09:38:18 GMT",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283415"
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283686"
     },
     {
-     "at": "2026-11-30T07:03:25Z",
+     "at": "2026-12-07T07:06:12Z",
+     "bytes": 115413,
+     "last_modified": "Wed, 02 Dec 2026 09:38:18 GMT",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=378"
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283688"
     },
     {
-     "at": "2026-11-30T07:03:25Z",
+     "at": "2026-12-07T07:06:13Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=378&ct1=0"
+     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=382"
     },
     {
-     "at": "2026-11-30T07:03:26Z",
-     "bytes": 56051,
-     "last_modified": "Thu, 26 Nov 2026 12:39:38 GMT",
+     "at": "2026-12-07T07:06:14Z",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283417"
+     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=382&ct1=0"
     },
     {
-     "at": "2026-11-30T07:03:26Z",
-     "bytes": 1326212,
-     "last_modified": "Thu, 26 Nov 2026 12:39:38 GMT",
+     "at": "2026-12-07T07:06:14Z",
+     "bytes": 47381,
+     "last_modified": "Wed, 02 Dec 2026 09:53:42 GMT",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283418"
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283691"
     },
     {
-     "at": "2026-11-30T07:03:26Z",
-     "bytes": 735504,
-     "last_modified": "Thu, 26 Nov 2026 12:39:38 GMT",
+     "at": "2026-12-07T07:06:15Z",
+     "bytes": 53914,
+     "last_modified": "Wed, 02 Dec 2026 09:53:42 GMT",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283419"
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283693"
     },
     {
-     "at": "2026-11-30T07:03:27Z",
+     "at": "2026-12-07T07:06:15Z",
+     "bytes": 18983110,
+     "last_modified": "Wed, 02 Dec 2026 09:53:42 GMT",
      "method": "GET",
      "status": 200,
-     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=379"
+     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283695"
     },
     {
-     "at": "2026-11-30T07:03:27Z",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=379&ct1=0"
-    },
-    {
-     "at": "2026-11-30T07:03:27Z",
-     "bytes": 162876,
-     "last_modified": "Fri, 27 Nov 2026 07:31:44 GMT",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283465"
-    },
-    {
-     "at": "2026-11-30T07:03:28Z",
-     "bytes": 1830797,
-     "last_modified": "Fri, 27 Nov 2026 07:31:44 GMT",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283466"
-    },
-    {
-     "at": "2026-11-30T07:03:28Z",
-     "bytes": 341369,
-     "last_modified": "Fri, 27 Nov 2026 07:31:44 GMT",
-     "method": "GET",
-     "status": 200,
-     "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283467"
-    },
-    {
-     "at": "2026-11-30T07:04:38Z",
-     "bytes": 86676,
-     "etag": "15294-661727b23be50",
-     "last_modified": "Sun, 29 Nov 2026 23:16:20 GMT",
+     "at": "2026-12-07T07:08:13Z",
+     "bytes": 88252,
+     "etag": "158bc-661ff4b3554c8",
+     "last_modified": "Sun, 06 Dec 2026 23:16:06 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-elegislativa/100NavrhAktuNavrh.json.gz"
     },
     {
-     "at": "2026-11-30T07:04:39Z",
-     "bytes": 1289968,
-     "etag": "13aef0-661727d63afb8",
-     "last_modified": "Sun, 29 Nov 2026 23:16:58 GMT",
+     "at": "2026-12-07T07:08:14Z",
+     "bytes": 1320512,
+     "etag": "142640-661ff4c9bb2f8",
+     "last_modified": "Sun, 06 Dec 2026 23:16:30 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-elegislativa/104NavrhAktuVrstvaNavrhu.json.gz"
     },
     {
-     "at": "2026-11-30T07:04:40Z",
-     "bytes": 592457,
-     "etag": "90a49-661727d0b0868",
-     "last_modified": "Sun, 29 Nov 2026 23:16:52 GMT",
+     "at": "2026-12-07T07:08:15Z",
+     "bytes": 605513,
+     "etag": "93d49-661ff4c4b3580",
+     "last_modified": "Sun, 06 Dec 2026 23:16:24 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-elegislativa/107NavrhAktuDokument.json.gz"
     },
     {
-     "at": "2026-11-30T07:04:42Z",
-     "bytes": 18916982,
-     "etag": "120a676-6617279705d48",
-     "last_modified": "Sun, 29 Nov 2026 23:15:51 GMT",
+     "at": "2026-12-07T07:08:16Z",
+     "bytes": 19386195,
+     "etag": "127cf53-661ff49b36fb8",
+     "last_modified": "Sun, 06 Dec 2026 23:15:41 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-elegislativa/140NavrhAktuObjekt.json.gz"
@@ -1519,102 +1305,83 @@
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "navrhy/snemovna/2025/373",
-     "navrhy/snemovna/2025/374",
-     "navrhy/snemovna/2025/375",
-     "navrhy/snemovna/2025/376",
-     "navrhy/snemovna/2025/377",
-     "navrhy/snemovna/2025/378",
-     "navrhy/snemovna/2025/379"
+     "navrhy/snemovna/2025/380",
+     "navrhy/snemovna/2025/381",
+     "navrhy/snemovna/2025/382"
     ],
     "changed": [
      "navrhy/data/bill-stages",
      "navrhy/data/bills",
+     "navrhy/data/senate-prints",
      "navrhy/data/votes/2025-poslanci",
-     "navrhy/snemovna/2025/14",
+     "navrhy/snemovna/2025/46",
      "navrhy/snemovna/2025/48",
      "navrhy/snemovna/2025/52",
      "navrhy/snemovna/2025/53",
-     "navrhy/snemovna/2025/58",
      "navrhy/snemovna/2025/62",
-     "navrhy/snemovna/2025/69",
-     "navrhy/snemovna/2025/179",
+     "navrhy/snemovna/2025/98",
+     "navrhy/snemovna/2025/114",
+     "navrhy/snemovna/2025/115",
+     "navrhy/snemovna/2025/153",
+     "navrhy/snemovna/2025/171",
+     "navrhy/snemovna/2025/181",
      "navrhy/snemovna/2025/210",
+     "navrhy/snemovna/2025/213",
      "navrhy/snemovna/2025/216",
+     "navrhy/snemovna/2025/218",
+     "navrhy/snemovna/2025/222",
      "navrhy/snemovna/2025/235",
-     "navrhy/snemovna/2025/259",
-     "navrhy/snemovna/2025/263",
-     "navrhy/snemovna/2025/271",
-     "navrhy/snemovna/2025/272",
-     "navrhy/snemovna/2025/281",
-     "navrhy/snemovna/2025/287",
-     "navrhy/snemovna/2025/288",
-     "navrhy/snemovna/2025/296",
+     "navrhy/snemovna/2025/269",
+     "navrhy/snemovna/2025/270",
+     "navrhy/snemovna/2025/274",
+     "navrhy/snemovna/2025/278",
+     "navrhy/snemovna/2025/279",
+     "navrhy/snemovna/2025/295",
      "navrhy/snemovna/2025/300",
      "navrhy/snemovna/2025/301",
-     "navrhy/snemovna/2025/303",
-     "navrhy/snemovna/2025/304",
-     "navrhy/snemovna/2025/305",
-     "navrhy/snemovna/2025/306",
-     "navrhy/snemovna/2025/307",
-     "navrhy/snemovna/2025/308",
-     "navrhy/snemovna/2025/310",
      "navrhy/snemovna/2025/311",
-     "navrhy/snemovna/2025/312",
-     "navrhy/snemovna/2025/315",
-     "navrhy/snemovna/2025/319",
+     "navrhy/snemovna/2025/316",
+     "navrhy/snemovna/2025/321",
+     "navrhy/snemovna/2025/323",
      "navrhy/snemovna/2025/324",
-     "navrhy/snemovna/2025/326",
-     "navrhy/snemovna/2025/328",
-     "navrhy/snemovna/2025/333",
-     "navrhy/snemovna/2025/334",
-     "navrhy/snemovna/2025/335",
-     "navrhy/snemovna/2025/336",
-     "navrhy/snemovna/2025/337",
-     "navrhy/snemovna/2025/339",
-     "navrhy/snemovna/2025/340",
-     "navrhy/snemovna/2025/341",
-     "navrhy/snemovna/2025/343",
+     "navrhy/snemovna/2025/325",
      "navrhy/snemovna/2025/344",
-     "navrhy/snemovna/2025/346",
-     "navrhy/snemovna/2025/356",
+     "navrhy/snemovna/2025/354",
      "navrhy/snemovna/2025/357",
      "navrhy/snemovna/2025/365",
      "navrhy/snemovna/2025/366",
      "navrhy/snemovna/2025/367",
-     "navrhy/snemovna/2025/368",
-     "navrhy/snemovna/2025/369",
+     "navrhy/snemovna/2025/376",
      "navrhy/data/votes/2025"
     ],
     "removed": []
    },
-   "snapshot": "2026-11-30",
+   "snapshot": "2026-12-07",
    "source": "legislative-process",
-   "started": "2026-11-30T07:00:01Z",
+   "started": "2026-12-07T07:00:00Z",
    "titles": {
-    "navrhy/snemovna/2025/14": "Novela z. o látkách, které poškozují ozonovou vrstvu",
+    "navrhy/snemovna/2025/114": "Vl.n.z. o uhlíkovém vyrovnání",
+    "navrhy/snemovna/2025/153": "Novela z. o regulaci reklamy",
+    "navrhy/snemovna/2025/216": "Novela z. - trestní zákoník",
+    "navrhy/snemovna/2025/218": "Novela z. o dani z přidané hodnoty",
+    "navrhy/snemovna/2025/279": "Novela z. o účetnictví",
     "navrhy/snemovna/2025/300": "Novela z. - zákoník práce",
     "navrhy/snemovna/2025/301": "Vl. n. z. o platformové práci",
-    "navrhy/snemovna/2025/311": "Novela z. o daních z příjmů",
-    "navrhy/snemovna/2025/344": "Rozpočet SFŽP na rok 2027",
-    "navrhy/snemovna/2025/357": "Návrh rozpočtu SFA na rok 2027",
-    "navrhy/snemovna/2025/365": "Dotační programy zemědělství pro rok 2027",
-    "navrhy/snemovna/2025/366": "Návrh rozpočtu SZIF na rok 2027",
-    "navrhy/snemovna/2025/373": "Novela z. o ochraně veřejného zdraví",
-    "navrhy/snemovna/2025/374": "Zpr. o činnosti kontrolní rady GA ČR říjen 2025 - září 2026",
-    "navrhy/snemovna/2025/375": "Novela z. o integrované preven. a omez. znečištění",
-    "navrhy/snemovna/2025/376": "Novela z. - trestní zákoník",
+    "navrhy/snemovna/2025/324": "Vl.n.z. o státním rozpočtu ČR na rok 2027",
+    "navrhy/snemovna/2025/354": "Novela z. - školský zákon",
     "navrhy/snemovna/2025/377": "Písemná interpelace E. Weimerové na A. Babiše ve věci opakovaných výroků předsedy vlády na adresu novinářů a sdělovacích prostředků a jejich důsledků",
     "navrhy/snemovna/2025/378": "Písemná interpelace E. Weimerové na P. Macinku ve věci pravidel pro udělování akreditací novinářům na tiskové konference MZV",
     "navrhy/snemovna/2025/379": "Písemná interpelace M. Hlavatého na A. Babiše ve věci konkrétního postupu předsedy vlády v souvislosti s konferencí spolku Svatopluk",
-    "navrhy/snemovna/2025/58": "Novela z. o výrobcích s ukončenou životností",
-    "navrhy/snemovna/2025/69": "Vl.n.z. o digitální ekonomice"
+    "navrhy/snemovna/2025/380": "Novela z. o pozemkových úpravách",
+    "navrhy/snemovna/2025/381": "Vl. n. ústav. zákona o referendu",
+    "navrhy/snemovna/2025/382": "Zpráva o životním prostředí České republiky 2025",
+    "navrhy/snemovna/2025/98": "Novela z. o mezinárodní spolupráci při správě daní"
    },
    "unexplained": 0,
    "verify": {
     "method": "verify_data.py: every value of navrhy/data/ against psp.cz's raw .unl files",
     "ok": true,
-    "versions_checked": 16839245,
+    "versions_checked": 16896335,
     "versions_differ": 0
    }
   },
