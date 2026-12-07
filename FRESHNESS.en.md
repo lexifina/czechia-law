@@ -4,7 +4,7 @@
 
 How global-law measures how current every country is: [global-law FRESHNESS.md](https://github.com/lexifina/global-law/blob/main/FRESHNESS.md). For Czechia:
 
-- e-Sbírka's open data last read and the whole history compared with it: **2026-12-06 05:46 UTC**.
+- e-Sbírka's open data last read and the whole history compared with it: **2026-12-07 05:45 UTC**.
 - In-scope acts at the source: 18 637; in this repository: 18 628; newest at the source `sb/2026/247`, here `sb/2026/247`.
 - Not published: 9 (e-Sbírka has published only a notice that it is digitising the text (§ 12 of Act 222/2016 allows 30 days): 9); with no reason: 0.
 
