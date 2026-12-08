@@ -4,13 +4,13 @@
 
 Jak global-law sleduje všechny země: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Tato stránka je totéž jen pro Česko: každé čtení oficiálního zdroje, kdy proběhlo a co z něj vzešlo (nové, změněné a zrušené předpisy). Strojově čitelná podoba je v [data/checks/](../data/checks/) (JSON Lines, schéma `lexifina-check/1`), v `git log` jako commity `Kind: check` a po měsících v [checks/](checks/).
 
-**Poslední kontrola:** 2026-12-07 05:45 UTC, e-Sbírka – otevřená data (Ministerstvo vnitra ČR): přečteno 12 adres; 0 nových, 1 změněných, 3 zrušených; změny zveřejněny; nezveřejněno 9, z toho bez důvodu 0. Příznaky: `flip-flop`.
+**Poslední kontrola:** 2026-12-08 05:48 UTC, e-Sbírka – otevřená data (Ministerstvo vnitra ČR): přečteno 12 adres; 3 nových, 3 změněných, 3 zrušených; změny zveřejněny; nezveřejněno 9, z toho bez důvodu 0. Příznaky: `flip-flop`.
 
 ## Zdroje
 
 | Zdroj | Složky | Jak často | Poslední úspěšná kontrola | Poslední výsledek | Stav |
 | --- | --- | --- | --- | --- | --- |
-| [e-Sbírka – otevřená data (Ministerstvo vnitra ČR)](https://opendata.eselpoint.gov.cz/datove-sady-esbirka/) | `sb/` | denně | 2026-12-07 05:45 UTC | změny zveřejněny | sledován |
+| [e-Sbírka – otevřená data (Ministerstvo vnitra ČR)](https://opendata.eselpoint.gov.cz/datove-sady-esbirka/) | `sb/` | denně | 2026-12-08 05:48 UTC | změny zveřejněny | sledován |
 | [e-Sbírka – mezinárodní smlouvy a Úřední list](https://opendata.eselpoint.gov.cz/datove-sady-esbirka/) | `sbms/`, `ul/`, `sb/` | denně | 2026-12-07 06:56 UTC | beze změny | sledován |
 | [Sbírka právních předpisů územních samosprávných celků](https://sbirkapp.gov.cz) | `local/` | denně | 2026-11-22 20:04 UTC | kontrola selhala | sledován: sčítání jednou týdně; předpisy, jejichž detail se dosud nečetl, jsou vedeny bez důvodu |
 | [Úřad pro publikace EU (Cellar)](https://publications.europa.eu) | `eu/` | týdně | — | — | zatím nesledován |
@@ -23,6 +23,7 @@ Jak global-law sleduje všechny země: [global-law monitoring/](https://github.c
 
 | Začátek (UTC) | Zdroj | Přečteno | Nové | Změněné | Zrušené | Nezveřejněno (bez důvodu) | Výsledek | Commity |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-08 05:30](checks/2026-12.md#cz-e-sbirka-20261208t053001z) | e-sbirka | 12 | 3 | 3 | 3 | 9 (0) | změny zveřejněny `flip-flop` | [11](https://github.com/lexifina/czechia-law/compare/943113cc016c...c7efaa7359d8) |
 | [2026-12-07 07:00](checks/2026-12.md#cz-legislative-process-20261207t070000z) | legislative-process | 117 | 3 | 15 | 0 | 3 (0) | změny zveřejněny | [16](https://github.com/lexifina/czechia-law/compare/57c855aa394e...a90929dac00a) |
 | [2026-12-07 06:50](checks/2026-12.md#cz-e-sbirka-extra-20261207t065001z) | e-sbirka-extra | 6 | 0 | 0 | 0 | 0 (0) | beze změny | — |
 | [2026-12-07 05:30](checks/2026-12.md#cz-e-sbirka-20261207t053001z) | e-sbirka | 12 | 0 | 1 | 3 | 9 (0) | změny zveřejněny `flip-flop` | [6](https://github.com/lexifina/czechia-law/compare/6566497388cb...732c815c8406) |
