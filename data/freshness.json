@@ -1,12 +1,12 @@
 {
  "schema": "cz-freshness/1",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "note": "How current czechia-law is, from its check trail (data/checks/): the day e-Sbírka's open data was last read and every act checked against it. tools/checktrail.py reads the trail.",
- "checked_against_official_source": "2026-12-07",
+ "checked_against_official_source": "2026-12-08",
  "totals": {
-  "acts": 379,
+  "acts": 18631,
   "by_status": {
-   "current": 379,
+   "current": 18631,
    "pending-change": 0,
    "stale": 0,
    "unverified": 0,
@@ -18,8 +18,8 @@
    "source": "e-sbirka",
    "name": "e-Sbírka open data (Ministry of the Interior)",
    "state": "available",
-   "last_successful_check": "2026-12-07",
-   "last_successful_contact": "2026-12-07"
+   "last_successful_check": "2026-12-08",
+   "last_successful_contact": "2026-12-08"
   },
   {
    "source": "e-sbirka-extra",
