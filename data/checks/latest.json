@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:58:36Z",
+ "generated": "2026-12-09T14:56:15Z",
  "last_success": {
   "courts": null,
   "e-sbirka": "2026-12-08T05:48:06Z",
@@ -261,144 +261,34 @@
   "e-sbirka-extra": {
    "attempt": 1,
    "audit": null,
-   "census": {
-    "newest_at_source": "sb/2026/252",
-    "newest_in_repo": "sb/2026/252",
-    "repo": 26826,
-    "source_in_scope": 26826
-   },
-   "check_id": "cz-e-sbirka-extra-20261208T065001Z",
-   "commits": {
-    "count": 1,
-    "from": "5416de9443c7f973ed4a7ad8fde5f775e066122d",
-    "to": "00cceff5126eb66e45bb424e4edd2f21484f2f2c"
-   },
+   "census": {},
+   "check_id": "cz-e-sbirka-extra-20261209T145559Z",
+   "commits": null,
    "corpus": "czechia/national/treaties-and-journal",
-   "error": null,
-   "finished": "2026-12-08T06:58:35Z",
+   "error": "daily.py held the datasets all day",
+   "finished": "2026-12-09T14:55:59Z",
    "flags": [],
    "gap": [],
-   "outcome": "changed",
+   "outcome": "failed",
    "published": {
-    "added": [
-     "sb/2026/252"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": [
-    {
-     "at": "2026-12-08T06:50:01Z",
-     "bytes": 180144749,
-     "etag": "abcca6d-66216c7a72718",
-     "last_modified": "Tue, 08 Dec 2026 03:17:18 GMT",
-     "method": "HEAD",
-     "status": 200,
-     "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/001PravniAktZneni.json.gz"
-    },
-    {
-     "at": "2026-12-08T06:50:01Z",
-     "bytes": 5500149,
-     "etag": "53ecf5-66216511eaf80",
-     "last_modified": "Tue, 08 Dec 2026 02:44:10 GMT",
-     "method": "HEAD",
-     "status": 200,
-     "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/002PravniAkt.json.gz"
-    },
-    {
-     "at": "2026-12-08T06:50:01Z",
-     "bytes": 1242672616,
-     "etag": "4a11ade8-662182c4b3f50",
-     "last_modified": "Tue, 08 Dec 2026 04:57:02 GMT",
-     "method": "HEAD",
-     "status": 200,
-     "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/003PravniAktZneniFragment.json.gz"
-    },
-    {
-     "at": "2026-12-08T06:50:02Z",
-     "bytes": 533789644,
-     "etag": "1fd0fbcc-6621618fd3590",
-     "last_modified": "Tue, 08 Dec 2026 02:28:28 GMT",
-     "method": "HEAD",
-     "status": 200,
-     "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/004PravniAktFragment.json.gz"
-    },
-    {
-     "at": "2026-12-08T06:50:02Z",
-     "bytes": 6138450,
-     "etag": "5daa52-662178cc1ec68",
-     "last_modified": "Tue, 08 Dec 2026 04:12:25 GMT",
-     "method": "HEAD",
-     "status": 200,
-     "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/006PravniAktMetadata.json.gz"
-    },
-    {
-     "at": "2026-12-08T06:50:02Z",
-     "bytes": 20285019,
-     "etag": "135865b-6621666fdbaf8",
-     "last_modified": "Tue, 08 Dec 2026 02:50:16 GMT",
-     "method": "HEAD",
-     "status": 200,
-     "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/007PravniAktKonsolidacniVazba.json.gz"
-    }
-   ],
+   "requests": [],
    "runner": "czechia-law watch/e-sbirka-extra.py (7be88a2604)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "sb/2026/252"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-08",
+   "snapshot": null,
    "source": "e-sbirka-extra",
-   "started": "2026-12-08T06:50:01Z",
-   "titles": {
-    "sb/2026/252": "Rozhodnutí prezidenta republiky o vyhlášení opakovaného hlasování ve volbách do Senátu Parlamentu České republiky"
-   },
+   "started": "2026-12-09T14:55:59Z",
+   "titles": {},
    "unexplained": 0,
-   "verify": {
-    "corrections": 0,
-    "differ_examples": [
-     "sb/1997/n63",
-     "sb/2003/n1",
-     "sb/2020/n1",
-     "sbms/2013/8",
-     "sbms/2013/37",
-     "sbms/2013/41",
-     "sbms/2013/42",
-     "sbms/2013/44",
-     "sbms/2013/45",
-     "sbms/2013/50",
-     "sbms/2013/59",
-     "sbms/2013/66",
-     "sbms/2013/67",
-     "sbms/2013/82",
-     "sbms/2013/83",
-     "sbms/2013/93",
-     "sbms/2013/96",
-     "sbms/2013/97"
-    ],
-    "ends_checked": 0,
-    "ends_wrong": 0,
-    "hist_tip_checked": 11979,
-    "method": "letters and digits of every new text equal e-Sbírka's fragments; every held item rendered again and compared with its file at the tip of main (blob id); an item whose record changed at e-Sbírka and whose text differs is corrected; versions_differ counts the rest",
-    "new_versions_checked": 0,
-    "ok": false,
-    "prom_rendered_again": 14846,
-    "published_checked": [
-     {
-      "batch": "sb-prom",
-      "commits": 1,
-      "mismatches": 0
-     }
-    ],
-    "restated": 0,
-    "stale_at_head_touched": 0,
-    "versions_checked": 26825,
-    "versions_differ": 18
-   }
+   "verify": null
   },
   "legislative-process": {
    "attempt": 1,
