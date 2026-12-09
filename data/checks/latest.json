@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-09T15:14:21Z",
+ "generated": "2026-12-09T16:02:30Z",
  "last_success": {
   "courts": null,
   "e-sbirka": "2026-12-09T15:14:20Z",
-  "e-sbirka-extra": "2026-12-08T06:58:35Z",
+  "e-sbirka-extra": "2026-12-09T16:02:29Z",
   "eu-cellar": null,
   "legislative-process": "2026-12-07T07:08:17Z",
   "ndk": null,
@@ -259,36 +259,147 @@
    }
   },
   "e-sbirka-extra": {
-   "attempt": 1,
+   "attempt": 2,
    "audit": null,
-   "census": {},
-   "check_id": "cz-e-sbirka-extra-20261209T145559Z",
-   "commits": null,
+   "census": {
+    "newest_at_source": "sb/2026/252",
+    "newest_in_repo": "sb/2026/252",
+    "repo": 26826,
+    "source_in_scope": 26826
+   },
+   "check_id": "cz-e-sbirka-extra-20261209T155556Z",
+   "commits": {
+    "count": 1,
+    "from": "16b4536b7cfdefb3b84c4e078d9820f076cf1ad7",
+    "to": "37a95ed4e155da6bb24df2c97fba36cea2b94c70"
+   },
    "corpus": "czechia/national/treaties-and-journal",
-   "error": "daily.py held the datasets all day",
-   "finished": "2026-12-09T14:55:59Z",
+   "error": null,
+   "finished": "2026-12-09T16:02:29Z",
    "flags": [],
    "gap": [],
-   "outcome": "failed",
+   "outcome": "changed",
    "published": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "sb/2004/n7"
+    ],
     "removed": []
    },
-   "requests": [],
+   "requests": [
+    {
+     "at": "2026-12-09T15:55:56Z",
+     "bytes": 180356603,
+     "etag": "ac005fb-6622ac5552cd0",
+     "last_modified": "Wed, 09 Dec 2026 03:08:19 GMT",
+     "method": "HEAD",
+     "status": 200,
+     "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/001PravniAktZneni.json.gz"
+    },
+    {
+     "at": "2026-12-09T15:55:57Z",
+     "bytes": 5501364,
+     "etag": "53f1b4-6622a436997b0",
+     "last_modified": "Wed, 09 Dec 2026 02:31:59 GMT",
+     "method": "HEAD",
+     "status": 200,
+     "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/002PravniAkt.json.gz"
+    },
+    {
+     "at": "2026-12-09T15:55:57Z",
+     "bytes": 1243801809,
+     "etag": "4a22e8d1-6622c263ae930",
+     "last_modified": "Wed, 09 Dec 2026 04:46:59 GMT",
+     "method": "HEAD",
+     "status": 200,
+     "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/003PravniAktZneniFragment.json.gz"
+    },
+    {
+     "at": "2026-12-09T15:55:57Z",
+     "bytes": 533955934,
+     "etag": "1fd3855e-6622a0b41f788",
+     "last_modified": "Wed, 09 Dec 2026 02:16:17 GMT",
+     "method": "HEAD",
+     "status": 200,
+     "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/004PravniAktFragment.json.gz"
+    },
+    {
+     "at": "2026-12-09T15:55:57Z",
+     "bytes": 6274141,
+     "etag": "5fbc5d-6622b8b43e008",
+     "last_modified": "Wed, 09 Dec 2026 04:03:39 GMT",
+     "method": "HEAD",
+     "status": 200,
+     "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/006PravniAktMetadata.json.gz"
+    },
+    {
+     "at": "2026-12-09T15:55:57Z",
+     "bytes": 20310721,
+     "etag": "135eac1-6622a5801bf90",
+     "last_modified": "Wed, 09 Dec 2026 02:37:44 GMT",
+     "method": "HEAD",
+     "status": 200,
+     "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/007PravniAktKonsolidacniVazba.json.gz"
+    }
+   ],
    "runner": "czechia-law watch/e-sbirka-extra.py (7be88a2604)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "ul/1957/108",
+     "sb/2004/n7"
+    ],
     "removed": []
    },
-   "snapshot": null,
+   "snapshot": "2026-12-09",
    "source": "e-sbirka-extra",
-   "started": "2026-12-09T14:55:59Z",
-   "titles": {},
+   "started": "2026-12-09T15:55:56Z",
+   "titles": {
+    "sb/2004/n7": "Sdělení Ministerstva vnitra o opravě tiskové chyby v úplném znění zákona č. 133/2000 Sb., o evidenci obyvatel a rodných číslech a o změně některých zákonů (záko"
+   },
    "unexplained": 0,
-   "verify": null
+   "verify": {
+    "corrections": 1,
+    "differ_examples": [
+     "sb/1997/n63",
+     "sb/2003/n1",
+     "sb/2020/n1",
+     "sbms/2013/8",
+     "sbms/2013/37",
+     "sbms/2013/41",
+     "sbms/2013/42",
+     "sbms/2013/44",
+     "sbms/2013/45",
+     "sbms/2013/50",
+     "sbms/2013/59",
+     "sbms/2013/66",
+     "sbms/2013/67",
+     "sbms/2013/82",
+     "sbms/2013/83",
+     "sbms/2013/93",
+     "sbms/2013/96",
+     "sbms/2013/97"
+    ],
+    "ends_checked": 0,
+    "ends_wrong": 0,
+    "hist_tip_checked": 11979,
+    "method": "letters and digits of every new text equal e-Sbírka's fragments; every held item rendered again and compared with its file at the tip of main (blob id); an item whose record changed at e-Sbírka and whose text differs is corrected; versions_differ counts the rest",
+    "new_versions_checked": 0,
+    "ok": false,
+    "prom_rendered_again": 14847,
+    "published_checked": [
+     {
+      "batch": "corr",
+      "commits": 1,
+      "mismatches": 0
+     }
+    ],
+    "restated": 0,
+    "stale_at_head_touched": 0,
+    "versions_checked": 26826,
+    "versions_differ": 18
+   }
   },
   "legislative-process": {
    "attempt": 1,

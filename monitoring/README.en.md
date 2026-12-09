@@ -11,7 +11,7 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
 | [e-Sbírka open data (Ministry of the Interior)](https://opendata.eselpoint.gov.cz/datove-sady-esbirka/) | `sb/` | daily | 2026-12-09 15:14 UTC | changes published | watched |
-| [e-Sbírka: international treaties and the Official Journal](https://opendata.eselpoint.gov.cz/datove-sady-esbirka/) | `sbms/`, `ul/`, `sb/` | daily | 2026-12-08 06:58 UTC | the check failed | watched |
+| [e-Sbírka: international treaties and the Official Journal](https://opendata.eselpoint.gov.cz/datove-sady-esbirka/) | `sbms/`, `ul/`, `sb/` | daily | 2026-12-09 16:02 UTC | changes published | watched |
 | [Collection of Legal Regulations of Local and Regional Authorities](https://sbirkapp.gov.cz) | `local/` | daily | 2026-11-22 20:04 UTC | the check failed | watched: census once a week; regulations whose detail page has not been read yet are listed with no reason |
 | [EU Publications Office (Cellar)](https://publications.europa.eu) | `eu/` | weekly | — | — | not watched yet |
 | [Chamber of Deputies (open data and prints) and e-Legislativa](https://www.psp.cz) | `navrhy/`, `usneseni-vlady/` | weekly | 2026-12-07 07:08 UTC | changes published | watched: ODOK materials and government resolutions are not read: odok.gov.cz's robots.txt disallows bots; e-Legislativa: dataset headers only |
@@ -23,6 +23,7 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-09 15:55](checks/2026-12.md#cz-e-sbirka-extra-20261209t155556z) | e-sbirka-extra | 6 | 0 | 1 | 0 | 0 (0) | changes published | [1](https://github.com/lexifina/czechia-law/compare/16b4536b7cfd...37a95ed4e155) |
 | [2026-12-09 14:55](checks/2026-12.md#cz-e-sbirka-20261209t145559z) | e-sbirka | 12 | 0 | 19 | 3 | 5 (0) | changes published `flip-flop` | [25](https://github.com/lexifina/czechia-law/compare/d319888a8937...661be9cff7fb) |
 | [2026-12-09 14:55](checks/2026-12.md#cz-e-sbirka-extra-20261209t145559z) | e-sbirka-extra | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-08 06:50](checks/2026-12.md#cz-e-sbirka-extra-20261208t065001z) | e-sbirka-extra | 6 | 1 | 0 | 0 | 0 (0) | changes published | [1](https://github.com/lexifina/czechia-law/compare/5416de9443c7...00cceff5126e) |
