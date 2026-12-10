@@ -81,7 +81,7 @@ for Windows. 10 worker processes.
 
 ## What an AI did
 
-This repository and its build were made by Claude Code with Claude Opus 5.5 (`claude-opus-5-5`), working for Lexifina:
+This repository and its build were made by an AI model, working for Lexifina:
 it read the terms, wrote the scripts, ran them and wrote this documentation. No AI wrote or changed any legal text, and
 no model runs at build time: every line of law is e-Sbírka's, reduced from HTML to text by `render.py`. The commit
 messages are assembled by code from e-Sbírka's data.
