@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-10T05:41:41Z",
+ "generated": "2026-12-10T06:57:56Z",
  "last_success": {
   "courts": null,
   "e-sbirka": "2026-12-10T05:41:41Z",
-  "e-sbirka-extra": "2026-12-09T16:02:29Z",
+  "e-sbirka-extra": "2026-12-10T06:57:55Z",
   "eu-cellar": null,
   "legislative-process": "2026-12-07T07:08:17Z",
   "ndk": null,
@@ -226,7 +226,7 @@
    }
   },
   "e-sbirka-extra": {
-   "attempt": 2,
+   "attempt": 1,
    "audit": null,
    "census": {
     "newest_at_source": "sb/2026/252",
@@ -234,79 +234,82 @@
     "repo": 26826,
     "source_in_scope": 26826
    },
-   "check_id": "cz-e-sbirka-extra-20261209T155556Z",
-   "commits": {
-    "count": 1,
-    "from": "16b4536b7cfdefb3b84c4e078d9820f076cf1ad7",
-    "to": "37a95ed4e155da6bb24df2c97fba36cea2b94c70"
-   },
+   "check_id": "cz-e-sbirka-extra-20261210T065001Z",
+   "commits": null,
    "corpus": "czechia/national/treaties-and-journal",
    "error": null,
-   "finished": "2026-12-09T16:02:29Z",
+   "finished": "2026-12-10T06:57:55Z",
    "flags": [],
    "gap": [],
-   "outcome": "changed",
+   "outcome": "no-change",
    "published": {
     "added": [],
-    "changed": [
-     "sb/2004/n7"
-    ],
+    "changed": [],
     "removed": []
    },
    "requests": [
     {
-     "at": "2026-12-09T15:55:56Z",
-     "bytes": 180356603,
-     "etag": "ac005fb-6622ac5552cd0",
-     "last_modified": "Wed, 09 Dec 2026 03:08:19 GMT",
+     "at": "2026-12-10T06:50:02Z",
+     "bytes": 180402139,
+     "etag": "ac0b7db-6623ed6d61e38",
+     "last_modified": "Thu, 10 Dec 2026 03:04:52 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/001PravniAktZneni.json.gz"
     },
     {
-     "at": "2026-12-09T15:55:57Z",
-     "bytes": 5501364,
-     "etag": "53f1b4-6622a436997b0",
-     "last_modified": "Wed, 09 Dec 2026 02:31:59 GMT",
+     "at": "2026-12-10T06:50:02Z",
+     "bytes": 5502208,
+     "etag": "53f500-6623e86ce5338",
+     "last_modified": "Thu, 10 Dec 2026 02:42:29 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/002PravniAkt.json.gz"
     },
     {
-     "at": "2026-12-09T15:55:57Z",
-     "bytes": 1243801809,
-     "etag": "4a22e8d1-6622c263ae930",
-     "last_modified": "Wed, 09 Dec 2026 04:46:59 GMT",
+     "at": "2026-12-10T06:50:02Z",
+     "bytes": 1205291377,
+     "etag": "47d74971-66240ada6f8f0",
+     "last_modified": "Thu, 10 Dec 2026 05:16:31 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/003PravniAktZneniFragment.json.gz"
     },
     {
-     "at": "2026-12-09T15:55:57Z",
-     "bytes": 533955934,
-     "etag": "1fd3855e-6622a0b41f788",
-     "last_modified": "Wed, 09 Dec 2026 02:16:17 GMT",
+     "at": "2026-12-10T06:50:02Z",
+     "bytes": 533993000,
+     "etag": "1fd41628-6623e4f7d6fb8",
+     "last_modified": "Thu, 10 Dec 2026 02:27:01 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/004PravniAktFragment.json.gz"
     },
     {
-     "at": "2026-12-09T15:55:57Z",
-     "bytes": 6274141,
-     "etag": "5fbc5d-6622b8b43e008",
-     "last_modified": "Wed, 09 Dec 2026 04:03:39 GMT",
+     "at": "2026-12-10T06:50:03Z",
+     "bytes": 6010914,
+     "etag": "5bb822-6623f9d022c78",
+     "last_modified": "Thu, 10 Dec 2026 04:00:16 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/006PravniAktMetadata.json.gz"
     },
     {
-     "at": "2026-12-09T15:55:57Z",
-     "bytes": 20310721,
-     "etag": "135eac1-6622a5801bf90",
-     "last_modified": "Wed, 09 Dec 2026 02:37:44 GMT",
+     "at": "2026-12-10T06:50:03Z",
+     "bytes": 20322046,
+     "etag": "13616fe-6623e92f96c10",
+     "last_modified": "Thu, 10 Dec 2026 02:45:53 GMT",
      "method": "HEAD",
      "status": 200,
      "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/007PravniAktKonsolidacniVazba.json.gz"
+    },
+    {
+     "at": "2026-12-10T06:52:23Z",
+     "bytes": 1205291377,
+     "last_modified": "Thu, 10 Dec 2026 05:16:31 GMT",
+     "method": "GET",
+     "sha256": "f9bb2c8fc354ee67b1a66991b2a547d2f83a7e2d63569264dc1d60a33fa4bbfa",
+     "status": 200,
+     "url": "https://opendata.eselpoint.gov.cz/datove-sady-esbirka/003PravniAktZneniFragment.json.gz"
     }
    ],
    "runner": "czechia-law watch/e-sbirka-extra.py (7be88a2604)",
@@ -315,19 +318,18 @@
     "added": [],
     "changed": [
      "ul/1957/108",
-     "sb/2004/n7"
+     "sb/1964/175",
+     "sb/2006/n7"
     ],
     "removed": []
    },
-   "snapshot": "2026-12-09",
+   "snapshot": "2026-12-10",
    "source": "e-sbirka-extra",
-   "started": "2026-12-09T15:55:56Z",
-   "titles": {
-    "sb/2004/n7": "Sdělení Ministerstva vnitra o opravě tiskové chyby v úplném znění zákona č. 133/2000 Sb., o evidenci obyvatel a rodných číslech a o změně některých zákonů (záko"
-   },
+   "started": "2026-12-10T06:50:01Z",
+   "titles": {},
    "unexplained": 0,
    "verify": {
-    "corrections": 1,
+    "corrections": 0,
     "differ_examples": [
      "sb/1997/n63",
      "sb/2003/n1",
@@ -355,15 +357,7 @@
     "new_versions_checked": 0,
     "ok": false,
     "prom_rendered_again": 14847,
-    "published_checked": [
-     {
-      "batch": "corr",
-      "commits": 1,
-      "mismatches": 0
-     }
-    ],
-    "restated": 0,
-    "stale_at_head_touched": 0,
+    "published_checked": [],
     "versions_checked": 26826,
     "versions_differ": 18
    }
